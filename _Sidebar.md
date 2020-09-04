@@ -7,6 +7,6 @@
   * [NEXUS on Theta][theta]
 
 [home]: https://github.com/nextsw/nexus/wiki
-[general]: https://github.com/nextsw/nexus/wiki/General
+[general]: https://github.com/nextsw/nexus/wiki/Installing-and-running-nexus
 [g4]: https://github.com/nextsw/nexus/wiki/GEANT4-installation
 [theta]: https://github.com/nextsw/nexus/wiki/NEXUS-on-theta@alcf
