@@ -1,5 +1,3 @@
-# Building Nexus for Theta
-
 This page is to document the build process for nexus on Theta @ ALCF, Argonne's supercomputer.  Nexus was built and tested on the Theta login nodes (haswell CPUs from Intel), but the compute nodes are Intel KNL chips.  Software for the login node should run on the compute nodes, but will be missing the AVX512 vectorization instructions.  This leaves a lot of performance on the table, so to speak.  More documentation on Theta can be found in the [ALCF documentation pages](https://www.alcf.anl.gov/support-center/theta).
 
 ## Modules
