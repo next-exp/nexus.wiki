@@ -65,7 +65,7 @@ Once ROOT is installed, make sure to have:
 3. ROOTSYS/lib in your LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable. 
 
 ### gsl
-Since the v5_00_11 tag, NEXUS depends on the GNU Scientific Library for the simulation of double beta decay events. See the [GNU page] (http://www.gnu.org/software/gsl/) for the download and installation of gsl.
+Since the v5_00_11 tag, NEXUS depends on the GNU Scientific Library for the simulation of double beta decay events. See the [GNU page](http://www.gnu.org/software/gsl/) for the download and installation of gsl.
 Once you have gsl installed, make sure you have:
 1. gsl bin directory in your PATH variable.
 2. gsl lib directory in your LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable.
