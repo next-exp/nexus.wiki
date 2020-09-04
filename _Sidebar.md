@@ -4,7 +4,7 @@
 * Installation
   * [General][general]
   * [GEANT4 installation][g4]
-  * [NEXUS on Theta][tyheta]
+  * [NEXUS on Theta][theta]
 
 [home]: https://github.com/nextsw/nexus/wiki
 [general]: https://github.com/nextsw/nexus/wiki/General
