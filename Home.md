@@ -58,7 +58,7 @@ G4NEUTRONHPDATA environment variable pointing to the directory of the data file 
 where v1, v2, ... must be replaced with the specific version number of each data file. 
 
 ### ROOT
-NEXUS depends on ROOT for I/O and histogramming. You can download ROOT from [here] (http://root.cern.ch). You should install ROOT version >= 5.14.
+NEXUS depends on ROOT for I/O and histogramming. You can download ROOT from [here](http://root.cern.ch). You should install ROOT version >= 5.14.
 Once ROOT is installed, make sure to have:
 1. ROOTSYS environment variable pointing to the ROOT top-level directory.
 2. ROOTSYS/bin in your PATH variable.
@@ -71,7 +71,7 @@ Once you have gsl installed, make sure you have:
 2. gsl lib directory in your LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable.
 
 ### hdf5
-NEXUS has the ability of writing hdf5 output files, therefore depends on the hdf5 library. You can download it from [here] (https://www.hdfgroup.org/downloads/hdf5/). After the installation, you need to have the following environment variables defined:
+NEXUS has the ability of writing hdf5 output files, therefore depends on the hdf5 library. You can download it from [here](https://www.hdfgroup.org/downloads/hdf5/). After the installation, you need to have the following environment variables defined:
 1. hdf5 lib directory in your HDF5_LIB variable.
 2. hdf5 include directory in your HDF5_INC variable.
 3. hdf5 lib directory added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable.
