@@ -32,7 +32,7 @@ NEXUS uses SCons as a building system. Detailed information on SCons can be foun
 ```python setup.py install```
 
 ### Geant4
-NEXUS is based on Geant4. To install it, see the [Geant4 page](http://geant4.web.cern.ch/geant4/support/userdocuments.shtml). The recommended version is geant4.10.05.p01. A tag >= v5_04_00 is needed to run with this geant4 release.  A summary of the installation instructions can be found [here].
+NEXUS is based on Geant4. To install it, see the [Geant4 page](http://geant4.web.cern.ch/geant4/support/userdocuments.shtml). The recommended version is geant4.10.05.p01. A tag >= v5_04_00 is needed to run with this geant4 release.  A summary of the installation instructions can be found [here](https://github.com/nextsw/nexus/wiki/GEANT4-installation).
 
 Once Geant4 is installed, make sure to have:
 1. G4INSTALL environment variable pointing to the top-level Geant4 directory.
