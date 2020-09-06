@@ -15,4 +15,4 @@
 [g4]: https://github.com/nextsw/nexus/wiki/GEANT4-installation
 [theta]: https://github.com/nextsw/nexus/wiki/NEXUS-on-theta@alcf
 [style]: https://github.com/nextsw/nexus/wiki/Coding-conventions-and-style-guide
-[next-100]: https://github.com/nextsw/nexus/wiki/The-NEXT100-geometry
+[next-100]: https://github.com/nextsw/nexus/wiki/The-NEXT-100-geometry
