@@ -11,6 +11,7 @@
   * [Sensitive detectors][sd]
   * [Optical properties][op-prop]
   * [The NEXT-100 geometry][next-100]
+  * [Output format][hdf5]
 
 [home]: https://github.com/nextsw/nexus/wiki
 [general]: https://github.com/nextsw/nexus/wiki/Installing-and-running-nexus
@@ -20,3 +21,4 @@
 [next-100]: https://github.com/nextsw/nexus/wiki/The-NEXT-100-geometry
 [sd]: https://github.com/nextsw/nexus/wiki/Sensitive-detectors
 [op-prop]: https://github.com/nextsw/nexus/wiki/Setting-optical-properties
+[hdf5]: https://github.com/nextsw/nexus/wiki/Output-format
