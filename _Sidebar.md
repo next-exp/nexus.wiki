@@ -7,6 +7,7 @@
   * [NEXUS on Theta][theta]
 * Contributing to NEXUS
   * [Coding conventions and style guide][style]
+  * [NEXUS tests][tests]
 * Code documentation
   * [Sensitive detectors][sd]
   * [Optical properties][op-prop]
@@ -22,3 +23,4 @@
 [sd]: https://github.com/nextsw/nexus/wiki/Sensitive-detectors
 [op-prop]: https://github.com/nextsw/nexus/wiki/Setting-optical-properties
 [hdf5]: https://github.com/nextsw/nexus/wiki/Output-format
+[tests]: https://github.com/nextsw/nexus/wiki/Running-nexus-tests
