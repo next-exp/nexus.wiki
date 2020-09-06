@@ -1,4 +1,4 @@
-This guide assumes you have already a working installation of NEXUS. If this is not the case, please refer to [installation instructions]().
+This guide assumes you have already a working installation of NEXUS. If this is not the case, please refer to [installation instructions](https://github.com/nextsw/nexus/wiki/Installing-and-running-nexus).
 
 You'll find two examples: the first one is a basic example, while the second one explains how to run in look-up table production mode.
 
