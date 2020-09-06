@@ -13,6 +13,7 @@
   * [Optical properties][op-prop]
   * [The NEXT-100 geometry][next-100]
   * [Output format][hdf5]
+  * [User guide][guide]
 
 [home]: https://github.com/nextsw/nexus/wiki
 [general]: https://github.com/nextsw/nexus/wiki/Installing-and-running-nexus
@@ -24,3 +25,4 @@
 [op-prop]: https://github.com/nextsw/nexus/wiki/Setting-optical-properties
 [hdf5]: https://github.com/nextsw/nexus/wiki/Output-format
 [tests]: https://github.com/nextsw/nexus/wiki/Running-nexus-tests
+[guide]: https://github.com/nextsw/nexus/wiki/User-guide
