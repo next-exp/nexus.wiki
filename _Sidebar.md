@@ -8,7 +8,7 @@
 * Contributing to NEXUS
   * [Coding conventions and style guide][style]
 * Code documentation
-  * The NEXT-100 geometry[next-100]
+  * [The NEXT-100 geometry][next-100]
 
 [home]: https://github.com/nextsw/nexus/wiki
 [general]: https://github.com/nextsw/nexus/wiki/Installing-and-running-nexus
