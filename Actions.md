@@ -26,7 +26,7 @@ Following, we enumerate the name of the corresponding parameters together with t
 
 > [_DEFAULT_] -> It stores all the trajectories except those from optical photons and ionization electrons.
 >
-> [_OPTICAL_] -> It stores all the trajectories, included those from optical photons and ionization electrons. They yield much bigger DSTs than DEFAULT option.
+> [_OPTICAL_] -> It stores all the trajectories, included those from optical photons and ionization electrons. They yield much bigger output files than DEFAULT option.
 >
 > [_VALIDATION_] -> Based on DEFAULT action, it saves ROOT histograms with the energy of the gammas produced in the simulation. Its purpose is to compare these histograms across different versions of GEANT4.
 
@@ -34,7 +34,7 @@ Following, we enumerate the name of the corresponding parameters together with t
 
 > [_ANALYSYS_] -> It prints the total number of photons detected by all kinds of photosensors at the end of the run.
 >
-> [_SAVE_ALL_] -> It stores all the steps information of the specified particles in the specified volumes. It yields huge DSTs.
+> [_SAVE_ALL_] -> It stores all the steps information of the specified particles in the specified volumes. It yields huge output files.
 >
 > The way to set the list of particles and volumes is by adding in the ".config" file:
 >/Actions/SaveAllSteppingAction/select_particle e-
