@@ -14,6 +14,7 @@
   * [The NEXT-100 geometry][next-100]
   * [Output format][hdf5]
   * [User guide][guide]
+* [Actions][actions]
   * [Tags][tags]
 
 [home]: https://github.com/nextsw/nexus/wiki
@@ -27,4 +28,5 @@
 [hdf5]: https://github.com/nextsw/nexus/wiki/Output-format
 [tests]: https://github.com/nextsw/nexus/wiki/Running-nexus-tests
 [guide]: https://github.com/nextsw/nexus/wiki/User-guide
+[actions]: https://github.com/nextsw/nexus/wiki/Actions
 [tags]: https://github.com/nextsw/nexus/wiki/Tags
