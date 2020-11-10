@@ -2,7 +2,7 @@
 
 Nexus source can be downloaded from the git repository:
 
-```git clone https://github.com/nextsw/nexus.git```
+```git clone https://github.com/next-exp/nexus.git```
 
 This command will create a folder names nexus. To get a particular tag, just enter the nexus folder and type:
 
