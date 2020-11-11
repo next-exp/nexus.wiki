@@ -20,7 +20,7 @@ NEXUS depends on the following third-party libraries:
 
 ### SCons
 NEXUS uses SCons as a building system. Detailed information on SCons can be found [here](http://www.scons.org/doc/1.3.0/HTML/scons-user.html). To install SCons on your computer:
-1. Since SCons is written in Python, you must have Python installed on your system. SCons works with any version of Python 1 and 2 >1.5.2 (>2.5 is recommended). Recently, SCons started supporting Pyhton 3, too. 
+1. Since SCons is written in Python, you must have Python installed on your system. Working with Python 3 is recommended. 
 2. Download the [latest stable version](http://scons.org/pages/download.html) of SCons and uncompress the file.
 3. Move to the resulting folder and type (you may need super-user privileges for this to work): 
 ```python setup.py install```
