@@ -31,7 +31,7 @@ NEXUS is based on Geant4. To install it, see the [Geant4 page](http://geant4.web
 Once Geant4 is installed, make sure to have:
 1. G4INSTALL environment variable pointing to the top-level Geant4 directory.
 2. G4INSTALL/bin path added to the PATH variable.
-3. G4INSTALL/lib path added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable.
+3. G4INSTALL/lib path added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH if you are on a Mac) variable.
 
 Also, download the following data files from the Geant4 web page: PhotonEvaporation, G4EMLOW, RadioactiveDecay, G4ENSDFSTATE, G4SAIDDATA, G4NEUTRONXS and G4NDL and make sure to have:
 
