@@ -17,3 +17,11 @@ conda activate tests
 ```
 
 To run the tests, just type `pytest` from the main nexus folder.
+
+If a different version of the `hdf5` package from the one in the `tests` environment is used to produce nexus output, an error may appear running the tests. In that case the command
+
+```
+export HDF5_DISABLE_VERSION_CHECK=1 
+```
+
+should solve the problem.
