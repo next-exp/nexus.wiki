@@ -9,7 +9,7 @@ There is one group named 'MC' and five tables:
 
 /MC/particles
 
-/MC/sns_positions
+/MC/sns_position
 
 /MC/sns_response
 ```
@@ -95,7 +95,7 @@ SiPM_binning       1. microsecond
 PmtR11410_binning 25. nanosecond
 ```
 
-Finally, the **sensor_positions** table contains, as its own name says, the xyz position of all the sensors that have detected at least one photoelectron. Moreover, a string identifying the type of sensor is also stored in the *sensor_name* column.
+Finally, the **sns_position** table contains, as its own name says, the xyz position of all the sensors that have detected at least one photoelectron. Moreover, a string identifying the type of sensor is also stored in the *sensor_name* column.
 
 ```
    sensor_id     sensor_name               x           y           z
