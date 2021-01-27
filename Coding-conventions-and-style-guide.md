@@ -8,7 +8,7 @@ The following rules will guide you through the various pitfalls of **header** an
 
 1. Use forward declarations where possible.
 2. In `#ifndef`-`#define` guards, use the name of the class in capital letters + `_H` at the end.
-3. Use trailing underscores for global variables.
+3. Use trailing underscores for data members.
 4. Add a brief description of the purpose of the class (also in `.cc` files). Use an existing class as an example of the format.
 5. Try not to copy and paste the `#include` from another class, because you'll end up with a lot of them that you'll not use. Keep them to the minimum set needed by your code.
 
