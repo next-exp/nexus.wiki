@@ -14,7 +14,7 @@ Following, we enumerate the name of the corresponding parameters together with t
 >
 > The way to set the energy limits is by adding in the ".config" file:
 > /Actions/DefaultEventAction/energy_threshold 2.3 MeV
-> /Actions/DefaultEventAction/energy_max       3.0 MeV
+> /Actions/DefaultEventAction/max_energy       3.0 MeV
 >
 > Hint !! When simulating events with Edep = 0. (when simulating scintillation light for instance), this option won't store any event, as their Edep won't fulfill (Edep > 0.0). In these cases, use the "SAVE_ALL" option.
 >
