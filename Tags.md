@@ -1,3 +1,35 @@
+tag `v6_02_01` - 25 Mar 2021
+
+        - Fix IDs of DEMO++ PMTs.
+
+tag `v6_02_00` - 17 Feb 2021
+
+        - Add a new generator in the EL gap for light table production.
+        - Fix the composition of ITO to the best of our knowledge.
+        - Fix the position of the holes in the ICS of NEW.
+        - Add nix to nexus.
+        - Add the possibility of generating a single particle in a limited range of directions.
+        - Add the LSC rock geometry.
+        - Add photoelectric process.
+        - Simulate DEMO++ geometry.
+        - Fix GenericPhotosensor geometry to prevent photons from entering through the sides of the active area.
+
+tag `v6_01_01` - 6 Oct 2020
+
+        - Fix a bug in the position of SiPMs in the NEXT100 boards.
+
+tag `v6_01_00` - 8 Sept 2020
+
+        - Add NextFlex, a new flexible geometry which configurable sensors and dimensions,
+        meant to be used to study designs of future detectors.
+        - Change the implementation of the PmtSD class, in what concerns
+        the volume that triggers the detection.
+        - Add a stepping action that saves all the steps of certain particles
+        going through certain volumes.
+        - Remove the creation of .history files.
+        - Change the code according to nexus conventions.
+        - Add automatic tests for all the example macros.
+
 tag `v6_00_00` - 22 May 2020
 
 	- Rewrite the inner elements of the NEXT100 geometry, following the current design.
