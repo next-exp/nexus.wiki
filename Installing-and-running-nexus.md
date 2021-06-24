@@ -96,7 +96,7 @@ On unix systems (with make or ninja) you can speedup the build with cmake --buil
 
 ## Running nexus
 
-In order to run nexus, be sure to execute the setup script in the `scripts` folder:
+In order to run nexus, be sure to execute the setup script, placed in the `scripts` folder:
 
 `source /path/to/scripts/nexus_setup.sh`
 
