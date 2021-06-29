@@ -100,4 +100,8 @@ In order to run nexus, be sure to execute the setup script, placed in the `scrip
 
 `source /path/to/scripts/nexus_setup.sh`
 
-It will set the `NEXUSDIR` variable to the top level directory of the installation.
+It will set the `NEXUSDIR` variable to the top level directory of the installation. If you use a macOS more recent than Mojave (version >= 10.15), you should execute:
+
+`source /path/to/scripts/nexus_setup.zsh`
+
+instead.
