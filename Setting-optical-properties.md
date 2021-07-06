@@ -27,7 +27,6 @@ Geant4 doesn't allow to specify different values for different energies.
 *  Optical surfaces can be defined via two ways: Between two specific volumes (G4LogicalBorderSurface) or around one volume (G4LogicalSkinSurface).
 The following table summarizes the effective G4OpticalSurfaces, which are responsible for the surface properties, for all possible combinations of G4OpticalSurfaces. Thereby, the photons cross the surface from volume 1 to volume 2, “skin” stands for a G4LogicalSkinSurface around the corresponding volume, “border” represents a G4LogicalBorderSurface between both volumes (where the properties are specified for photons that approach the border from the volume corresponding to the column), and “a” or “b” distinguish different surfaces of the same type.
 ![Optical_Surfaces](https://next.ific.uv.es/DocDB/0012/001230/001/tabla_superficies.png)
-If one of the volumes is the mother volume of the other volume, the effective surface is always the G4LogicalBorderSurface of the daughter volume, disregarding from which volume the photons are approaching the surface.
 
 *  If you want to specify a surface property via G4LogicalBorderSurface for photons in both directions, you must add 2 different border surfaces: "volume1-volume2" & "volume2-volume1".
 
