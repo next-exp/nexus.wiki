@@ -8,7 +8,7 @@ Move to your NEXUS installation folder and type:
 
 ```bin/nexus -b -n 100 macros/nexus_example1.init.mac```
 
-On screen you should see text like this:
+On screen you should see a text like this:
 ```
 *************************************************************
  Geant4 version Name: geant4-10-02-patch-01    (26-February-2016)
@@ -37,15 +37,16 @@ You just simulated one hundred electrons moving through gaseous xenon at 15 bar 
 In the .init.mac file, the basic characteristics of the job are specified, namely the geometry, the generator, the actions to be used, the physics list.
 
 ```
-/Geometry/RegisterGeometry XE_SPHERE
+/nexus/RegisterGeometry XeSphere
 
-/Generator/RegisterGenerator SINGLE_PARTICLE
+/nexus/RegisterGenerator SingleParticleGenerator
 
-/Actions/RegisterRunAction DEFAULT
-/Actions/RegisterEventAction DEFAULT
-/Actions/RegisterTrackingAction DEFAULT
+/nexus/RegisterPersistencyManager PersistencyManager
 
-/control/execute macros/physics/DefaultPhysicsList.mac
+/nexus/RegisterRunAction DefaultRunAction
+/nexus/RegisterEventAction DefaultEventAction
+/nexus/RegisterTrackingAction DefaultTrackingAction
+
 /nexus/RegisterMacro macros/nexus_example1.config.mac
 ```
 
@@ -105,13 +106,15 @@ The macros/NEXT100_S2_table.init.mac file looks like the previous one:
 /PhysicsList/RegisterPhysics G4OpticalPhysics
 /PhysicsList/RegisterPhysics NexusPhysics
 
-/Geometry/RegisterGeometry NEXT100_OPT
+/nexus/RegisterGeometry Next100OpticalGeometry
 
-/Generator/RegisterGenerator SCINTILLATION
+/nexus/RegisterGenerator ScintillationGenerator
 
-/Actions/RegisterRunAction DEFAULT
-/Actions/RegisterEventAction SAVE_ALL 
-/Actions/RegisterTrackingAction DEFAULT  
+/nexus/RegisterPersistencyManager PersistencyManager
+
+/nexus/RegisterRunAction DefaultRunAction
+/nexus/RegisterEventAction SaveAllEventAction
+/nexus/RegisterTrackingAction DefaultTrackingAction 
 
 /nexus/RegisterMacro macros/NEXT100_S2_table.config.mac 
 ```
@@ -128,7 +131,7 @@ This is necessary whenever we want to simulate optical photons.
 - We are using a different generator: 
 
 ```
-/Generator/RegisterGenerator SCINTILLATION
+/nexus/RegisterGenerator ScintillationGenerator
 ```
 
 This generator produces a fixed number of photons with energy distributed according to the scintillation spectrum of the material where they are generated.
@@ -136,7 +139,7 @@ This generator produces a fixed number of photons with energy distributed accord
 - We are using an event action different from the default one:
 
 ```
-/Actions/RegisterEventAction SAVE_ALL
+/nexus/RegisterEventAction SaveAllEventAction
 ```
 
 This event action allows us to save all events, not just the ones with energy depositions in the active volume.
@@ -149,16 +152,15 @@ The macros/NEXT100_S2_table.config.mac reads:
 /event/verbose 0 
 /tracking/verbose 0
 
+/process/em/verbose 0
+
 ##### JOB CONTROL #####
 /nexus/random_seed -2
 
 ##### GEOMETRY #####
 /Geometry/Next100/pressure 15. bar
 /Geometry/Next100/max_step_size 1. mm
-/Geometry/Next100/specific_vertex_X 0. mm
-/Geometry/Next100/specific_vertex_Y 0. mm
-/Geometry/Next100/specific_vertex_Z 0. mm
-/Geometry/PmtR11410/SD_depth 3
+/Geometry/Next100/specific_vertex 0. 0. 0. mm
 
 /Generator/ScintGenerator/nphotons 100000
 /Generator/ScintGenerator/region   AD_HOC
