@@ -94,7 +94,7 @@ is the path of the output file of the job. The actual hdf5 file name will be tha
 ### A second example: the look-up table generation
 
 
-```./nexus -b -n number_of_photons per point macros/NEXT100_S2_table.init.mac```
+```./nexus -b -n number_of_photons macros/NEXT100_S2_table.init.mac```
 
 In this job, *number_of_photons* photons are generated in a fixed point.
 
