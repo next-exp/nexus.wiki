@@ -6,11 +6,11 @@ Following, we enumerate the name of the corresponding parameters together with t
 
 * **/Actions/RegisterRunAction**
 
-> [_DEFAULT_] -> Just prints RUN start / end messages.
+> [_Default_] -> Just prints RUN start / end messages.
 
 * **/Actions/RegisterEventAction**
 
-> [_DEFAULT_] -> It prints the number of simulated events and It stores the events whose deposited energy is between certain limits: Stored if: (Edep > energy_threshold) & (Edep < energy_max).
+> [_Default_] -> It prints the number of simulated events and It stores the events whose deposited energy is between certain limits: Stored if: (Edep > energy_threshold) & (Edep < energy_max).
 >
 > The way to set the energy limits is by adding in the ".config" file:
 > /Actions/DefaultEventAction/energy_threshold 2.3 MeV
