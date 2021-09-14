@@ -25,3 +25,13 @@ export HDF5_DISABLE_VERSION_CHECK=1
 ```
 
 should solve the problem.
+
+Remember: to run the tests, as well as to run nexus, you need to be sure to execute the setup script, placed in the `scripts` folder:
+
+`source /path/to/scripts/nexus_setup.sh`
+
+It will set the `NEXUSDIR` variable to the top level directory of the installation. If you use a macOS more recent than Mojave (version >= 10.15), you should execute:
+
+`source /path/to/scripts/nexus_setup.zsh`
+
+instead.
