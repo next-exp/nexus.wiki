@@ -91,8 +91,8 @@ CMake will detect your development environment, perform a series of test and gen
 
 * After CMake has finished running, type from the build directory:
 ```cmake --build .  --target install```.
-The --build option tells cmake to invoke the underlying build tool (make, ninja, xcodebuild, msbuild, etc). The underlying build tool can also be invoked directly of course, but the cmake --build command is more portable.
-On unix systems (with make or ninja) you can speedup the build with cmake --build . -- -jN where N is the number of available cores.
+
+The --build option tells cmake to invoke the underlying build tool (make, ninja, xcodebuild, msbuild, etc). The underlying build tool can also be invoked directly of course, but the cmake --build command is more portable. On unix systems (with make or ninja) you can speedup the build with cmake --build . -- -jN where N is the number of available cores.
 
 ## Running nexus
 
