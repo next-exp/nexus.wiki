@@ -96,12 +96,14 @@ On unix systems (with make or ninja) you can speedup the build with cmake --buil
 
 ## Running nexus
 
-In order to run nexus, be sure to execute the setup script, placed in the `scripts` folder:
+In order to run nexus, be sure to execute the setup script, placed in the `scripts` folder.
 
-`source /path/to/scripts/nexus_setup.sh`
-
-It will set the `NEXUSDIR` variable to the top level directory of the installation. If you use a macOS more recent than Mojave (version >= 10.15), you should execute:
+* If you use a macOS more recent than Mojave (version >= 10.15), you should execute:
 
 `source /path/to/scripts/nexus_setup.zsh`
 
-instead.
+* For the rest of operative systems:
+
+`source /path/to/scripts/nexus_setup.sh`
+
+It will set the `NEXUSDIR` variable to the top level directory of the installation. 
