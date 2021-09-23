@@ -1,6 +1,6 @@
 ## Getting the source
 
-Nexus source can be downloaded from the git repository:
+The NEXUS source can be downloaded from the git repository:
 
 ```git clone https://github.com/next-exp/nexus.git```
 
