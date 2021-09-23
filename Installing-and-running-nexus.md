@@ -71,9 +71,14 @@ NEXUS has the ability of writing hdf5 output files, therefore depends on the hdf
 3. hdf5 lib directory added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable.
 
 ## Installation
-To build NEXUS, just type: ```scons``` inside the top-level directory. The building script (SConstruct) tries to locate the headers and libraries of all dependencies using pkg-config scripts or examining common system-paths (/usr/local, for instance).
 
-It is also possible to build NEXUS with the CMake cross-platform build-generator tool. CMake does not build the project, it generates the files needed by your build tool (GNU make, Ninja, Visual Studio, etc.) for building NEXUS. The following are the basic building instructions for UNIX systems. We use here the command-line, non-interactive CMake interface.
+There are two different ways of building NEXUS: one uses SCons, and the other one CMake.
+
+### SCons
+Just type: ```scons``` inside the top-level directory. The building script (SConstruct) tries to locate the headers and libraries of all dependencies using pkg-config scripts or examining common system-paths (/usr/local, for instance).
+
+### CMake
+CMake does not build the project, it generates the files needed by your build tool (GNU make, Ninja, Visual Studio, etc.) for building NEXUS. The following are the basic building instructions for UNIX systems. We use here the command-line, non-interactive CMake interface.
 
 * Create a directory for containing the build. It is not supported to build NEXUS on the source directory. Go to this directory:
 
