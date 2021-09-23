@@ -75,7 +75,6 @@ To build NEXUS, just type: ```scons``` inside the top-level directory. The build
 
 It is also possible to build NEXUS with the CMake cross-platform build-generator tool. CMake does not build the project, it generates the files needed by your build tool (GNU make, Ninja, Visual Studio, etc.) for building NEXUS. The following are the basic building instructions for UNIX systems. We use here the command-line, non-interactive CMake interface.
 
-* Download and unpack the NEXUS's sources from the download area or using directly the Git repository.
 * Create a directory for containing the build. It is not supported to build NEXUS on the source directory. Go to this directory:
 
 ```mkdir <builddir>```
