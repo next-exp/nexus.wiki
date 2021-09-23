@@ -125,7 +125,7 @@ tag `v5_03_01` - 7 Mar 2018
 	- Raise a fatal exception when a configuration parameter is not
 	interpreted correctly.
 
-tag v5_03_00 - 28 Feb 2018
+tag `v5_03_00` - 28 Feb 2018
 
     - hdf5 writing capability added.
 	- Building code adapted to use scons-3.x.x, which uses python3.
@@ -133,21 +133,21 @@ tag v5_03_00 - 28 Feb 2018
 	- .gitignore file added.
 	- Possibility of customize SiPM time binning added.
 
-tag v5_02_10 - 27 Nov 2017
+tag `v5_02_10` - 27 Nov 2017
 
 	- Transparency of the GATE mesh changed from 76% to 84%, according
 	to the actual measurements of the diameter of the wires.
 
-tag v5_02_09 - 8 Aug 2017
+tag `v5_02_09` - 8 Aug 2017
 
 	- Bug in initialization of start ID fixed. 
 	- Generator of e+e- pair with customizable total kinetic energy added.
 	
-tag v5_02_08 - 30 Jul 2017
+tag `v5_02_08` - 30 Jul 2017
 
 	- Position of Th source on to the vessel and generator implemented.
 	
-tag v5_02_07 - 12 Jul 2017
+tag `v5_02_07` - 12 Jul 2017
 
 	- Inner and outer radii of the copper shielding changed according
 	to real design (overlaps of volumes detected).
@@ -156,15 +156,15 @@ tag v5_02_07 - 12 Jul 2017
 	- DEMO disk-shape calibration source geometry added.
 	- Calibration source macros reorganized.
 	
-tag v5_02_06 - 4 Jul 2017
+tag `v5_02_06` - 4 Jul 2017
 
 	- S1 scintillation yield default value changed.
 
-tag v5_02_05 - 30 Jun 2017
+tag `v5_02_05` - 30 Jun 2017
 
 	- Customizable starting event ID for each job added.
 
-tag v5_02_04 - 3 May 2017
+tag `v5_02_04` - 3 May 2017
 
 	- Bug fixed in the placement of the lead collimator in the axial
 	port.
