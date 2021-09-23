@@ -12,18 +12,11 @@ This command will create a folder names nexus. To get a particular tag, just ent
 
 NEXUS depends on the following third-party libraries:
 
-* SCons
 * Geant4
 * ROOT
 * gsl
 * hdf5
 
-### SCons
-NEXUS uses SCons as a building system. Detailed information on SCons can be found [here](http://www.scons.org/doc/1.3.0/HTML/scons-user.html). To install SCons on your computer:
-1. Since SCons is written in Python, you must have Python installed on your system. Working with Python 3 is recommended. 
-2. Download the [latest stable version](http://scons.org/pages/download.html) of SCons and uncompress the file.
-3. Move to the resulting folder and type (you may need super-user privileges for this to work): 
-```python setup.py install```
 
 ### Geant4
 NEXUS is based on Geant4. To install it, see the [Geant4 page](http://geant4.web.cern.ch/geant4/support/userdocuments.shtml). The recommended version is geant4.10.05.p01. A tag >= v5_04_00 is needed to run with this geant4 release.  A summary of the installation instructions can be found [here](https://github.com/nextsw/nexus/wiki/GEANT4-installation).
@@ -75,7 +68,13 @@ NEXUS has the ability of writing hdf5 output files, therefore depends on the hdf
 There are two different ways of building NEXUS: one uses SCons, and the other one CMake.
 
 ### SCons
-Just type: ```scons``` inside the top-level directory. The building script (SConstruct) tries to locate the headers and libraries of all dependencies using pkg-config scripts or examining common system-paths (/usr/local, for instance).
+Detailed information on SCons can be found [here](http://www.scons.org/doc/1.3.0/HTML/scons-user.html). To install SCons on your computer:
+1. Since SCons is written in Python, you must have Python installed on your system. Working with Python 3 is recommended. 
+2. Download the [latest stable version](http://scons.org/pages/download.html) of SCons and uncompress the file.
+3. Move to the resulting folder and type (you may need super-user privileges for this to work): 
+```python setup.py install```
+
+To build NEXUS just type: ```scons``` inside the top-level directory. The building script (SConstruct) tries to locate the headers and libraries of all dependencies using pkg-config scripts or examining common system-paths (/usr/local, for instance).
 
 ### CMake
 CMake does not build the project, it generates the files needed by your build tool (GNU make, Ninja, Visual Studio, etc.) for building NEXUS. The following are the basic building instructions for UNIX systems. We use here the command-line, non-interactive CMake interface.
