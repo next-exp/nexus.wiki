@@ -307,45 +307,45 @@ tag `v5_00_13`
 
     - Two new vertices added to NEXT100 geometries 
 
-tag v5_00_12 
+tag `v5_00_12` 
 
     - Change in z coordinate for those geometries that have a drift field 
     - Number of simulated events actually written to file saved as a property of the run
 
-tag v5_00_11 - 14 Apr 2016
+tag `v5_00_11` - 14 Apr 2016
 
     - Decay0 class added to generate double beta decay events
     - Teflon masks added in fron of dice boards for the NEW geometry
 
-tag v5_00_10 - 14 Mar 2016
+tag `v5_00_10` - 14 Mar 2016
 
      - Possibility of changing the z coordinate in the generation of EL table added for studies at different diffusions
 
 
-tag v5_00_09 - 25 Feb 2016
+tag `v5_00_09` - 25 Feb 2016
 
     - Macros for S1 parametrization in NEXT100 added + change in wavelength shifting simulation of decay times 
 
-tag v5_00_08 - 15 Feb 2016
+tag `v5_00_08` - 15 Feb 2016
  
     - Code for S1 parametrization + example macro files added
 
-tag v5_00_07 - 15 Feb 2016
+tag `v5_00_07` - 15 Feb 2016
 
 	- Bug fixed in generation of photons along the drift in the EL region
 
-tag v5_00_06 - 12 Feb 2016
+tag `v5_00_06` - 12 Feb 2016
 
 	- Vertex generator added to quartz plate
 	- New stepping action added as an example to track optical photons
 	- Label added to true hits to indicate the sensitive detector they belong to (ACTIVE, BUFFER...)
 
-tag v5_00_05 - 8 Feb 2016
+tag `v5_00_05` - 8 Feb 2016
 
 	- Changes in the PersistencyManager class to avoid wrong truncation and overflow.
 	- More updates of the NEXT-100 geometry.
 
-tag v5_00_02 - 26 Jan 2016
+tag `v5_00_02` - 26 Jan 2016
 
 	- Some minor changes in the NEW geometry, according to the latest drawings and
 	  current status. In particular the lateral (anode) and upper source collimators have 
@@ -356,7 +356,7 @@ tag v5_00_02 - 26 Jan 2016
 	  the current design of NEW.
 	- Nozzle holes in shielding eliminated + one nozzle in the NEXT-100 cut in order to fit.
 
-tag v5_00_00 - 28 Oct 2015
+tag `v5_00_00` - 28 Oct 2015
 
 	- Change from IRENE to GATE in persistency.
 	- 83Kr generator added.
@@ -364,7 +364,7 @@ tag v5_00_00 - 28 Oct 2015
 	- Event writing skipped if one event is aborted, in order not to have the whole run crashed.
 	- Obsolete GenbbInterface class  eliminated. Decay0 to be used instead.
 
-tag v4_04_05 - 19 Jun 2015
+tag `v4_04_05` - 19 Jun 2015
 
 	- transverse and longitudinal diffusion and electric field strength passed by configuration parameters
 	- Muon generator added
@@ -374,16 +374,16 @@ tag v4_04_05 - 19 Jun 2015
 	- macro added that shows how to stop a decay chain at any point
 	- Vertex generator added for the quartz plate.
 
-tag v4_04_04 - 5 May 2015
+tag `v4_04_04` - 5 May 2015
 
 	- More values of pressure added to calculate density of gaseous xenon in MaterialsList
 
-tag v4_04_03 - 4 Apr 2015
+tag `v4_04_03` - 4 Apr 2015
 
 	- EL table generation scheme changed to generation of the whole statistics 
 	for a given range of points, for NEW and NEXT-100 geometry.
 
-tag 4.04.00 - 9 Feb 2015
+tag `4.04.00` - 9 Feb 2015
 
 	- Version of nexus that depends on Geant4-10. It is backward-incompatible, 
 	meaning that cannot be used with previous versions of Geant4. 
@@ -391,7 +391,7 @@ tag 4.04.00 - 9 Feb 2015
 	- Change in the electromagnetic physics list: from 
  	G4EmLivermorePhysics to G4EmStandardPhysics_option4
 
-tag 4.03.10 - 23 Jan 2015
+tag `4.03.10` - 23 Jan 2015
 
 	- Addition to the NEW geometry: steel beam structure in the lead
 	castle, PMT bases, piggy tale connectors
@@ -399,12 +399,12 @@ tag 4.03.10 - 23 Jan 2015
 	- Scintillation yield parameter added to the NEW geometries
 	- Specific vertex generation option added to the NEW geometry
 
-tag 4.03.08 - 18 Sept 2014
+tag `4.03.08` - 18 Sept 2014
 
 	- Major modifications to the NEW geometry, according to the latest drawings.
 	- A few new parameters added for the EL process.
 	- Bug fixed in the storage of metadata.
 
-tag 4.03.03 - 5 Mar 2014
+tag `4.03.03` - 5 Mar 2014
 
 	-Next1EL.cc: back to using the most recent simulation of TPB wavelength shifting.
