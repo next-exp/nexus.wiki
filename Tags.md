@@ -217,11 +217,11 @@ tag `v5_01_16` - 20 Feb 2017
 	(currently in use)
 	- Muon generator completed
 
-tag v5_01_15 - 2 Jan 2017
+tag `v5_01_15` - 2 Jan 2017
 
 	- Header file missing 
 
-tag v5_01_14 - 2 Jan 2017
+tag `v5_01_14` - 2 Jan 2017
 
     - Bug fixed in the generation of vertices of the DB_PLUG region.
     - CENTER region in NEW is now the center of the active volume.
@@ -229,12 +229,12 @@ tag v5_01_14 - 2 Jan 2017
     - Axial port tube for calibration sources simulated, together with
 	the air inside it.
 
-tag v5_01_13 - 29 Dec 2016
+tag `v5_01_13` - 29 Dec 2016
 
     - Bug fixed in the generation of those vertices where the volume check was made with the vertex in
 	the local reference system  and not in the global one. 
 
-tag v5_01_12 - 16 Dec 2016
+tag `v5_01_12` - 16 Dec 2016
 
     - Lead block added as a configurable parameter to shield the
 	lateral port.
@@ -243,7 +243,7 @@ tag v5_01_12 - 16 Dec 2016
     - Fix in the AD_HOC region: the vertex must be in the drift length
 	reference system.
 
-tag v5_01_11 - 23 Nov 2016
+tag `v5_01_11` - 23 Nov 2016
 
     - NaI scintillator added to the NEW geometry as a sensitive
 	detector.
@@ -252,33 +252,33 @@ tag v5_01_11 - 23 Nov 2016
     - Muon generator surface added to NEW and NEXT100.
     - Neutron generator with fixed energy added.
 
-tag v5_01_10 - 01 Nov 2016
+tag `v5_01_10` - 01 Nov 2016
 
     - Possibility of using any value of pressure added.
 
-tag v5_01_09 - 12 Oct 2016
+tag `v5_01_09` - 12 Oct 2016
 
     - Possibility of using internal machined Na or Th source via configuration parameter.
 
-tag v5_01_07 - 21 Sep 2016
+tag `v5_01_07` - 21 Sep 2016
 
     - Dependency on hdf5 added.
     - Fixed problem in full simulation, following latest change of coordinates.
 
-tag v5_01_06 - 13 Sep 2016
+tag `v5_01_06` - 13 Sep 2016
 
     - Fix on previous tag.
 
-tag v5_01_05 - 13 Sep 2016
+tag `v5_01_05` - 13 Sep 2016
 
     - Mixture Ar+Xe added as a material and code modified t use it properly.
 
-tag v5_01_04 - 6 Sep 2016
+tag `v5_01_04` - 6 Sep 2016
 
     - Change in reference system applied to NEW and NEXT-100, which implies a rotation of Pi around Y axis and z displacement. This implies that all x positions change to -x
     - Mixture Ar+Xe added as a material + optical properties of gaseous Ar updated
 
-tag v5_01_03 - 2 Aug 2016
+tag `v5_01_03` - 2 Aug 2016
 
     - All ports in NEW simulated, along with their correspondent vertices
     - Two Na22 sources placed in the NEW geometry, one in the lateral and the other one in the upper port
@@ -286,24 +286,24 @@ tag v5_01_03 - 2 Aug 2016
     - Possibility of using Ar gas added to NEW geometry
     - Cs137.mac macro added to stop Xe137 decay chain
 
-tag v5_01_02 - 24 Jun 2016
+tag `v5_01_02` - 24 Jun 2016
 
     - Bug corrected in the placement of pedestal volume
     - Lab vertex generator added to the NEXT-100 geometry
 
-tag v5_01_01 - 21 Jun 2016
+tag `v5_01_01` - 21 Jun 2016
 
     - TPB eliminated from KDB
     - Enriched and depleted xenon added as new materials
     - New tracking action for geant4 version validation added
 
 
-tag v5_01_00 - May 2016
+tag `v5_01_00` - May 2016
 
     - First tag to be used with Geant4.10.02
     - Change in the way of linking to gsl
 
-tag v5_00_13 
+tag `v5_00_13` 
 
     - Two new vertices added to NEXT100 geometries 
 
