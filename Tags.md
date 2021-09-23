@@ -93,32 +93,32 @@ tag `v5_03_08` - 11 Oct 2018
 
     - Reserve more space for configuration parameters in hdf5 file.
 
-tag v5_03_07 - 11 Jul 2018
+tag `v5_03_07` - 11 Jul 2018
 
     - Bug fixed for the generation of the ICS volume.
 
-tag v5_03_06 - 5 July 2018
+tag `v5_03_06` - 5 July 2018
 
 	- Fix bug for generation in the HDPE_TUBE volume.
 
-tag v5_03_05 - 26 June 2018
+tag `v5_03_05` - 26 June 2018
 
 	- New volume added between the tracking plane endcap and the
 	shielding, to account for radioactive materials in the spaceship.
 
-tag v5_03_04 - 12 June 2018
+tag `v5_03_04` - 12 June 2018
 
 	- Saving hdf5 or GATE files become alternative.
 
-tag v5_03_03 - 16 May 2018
+tag `v5_03_03` - 16 May 2018
 
 	- Add vertex generators on PMT surface and internal enclosure surface.
 
-tag v5_03_02 - 23 Apr 2018
+tag `v5_03_02` - 23 Apr 2018
 
 	- Fix types to be able to store larger numbers.
 
-tag v5_03_01 - 7 Mar 2018
+tag `v5_03_01` - 7 Mar 2018
 
     - Time binning parameter name changed to be read in IC.
 	- Bugs in dimensional parameters fixed.
