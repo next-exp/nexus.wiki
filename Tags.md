@@ -175,21 +175,21 @@ tag `v5_02_04` - 3 May 2017
 	- Change of inner z size of lead castle, following recent
 	measurements at LSC. 
 
-tag v5_02_03 - 3 May 2017
+tag `v5_02_03` - 3 May 2017
 
 	- Name clash of two different configuration parameters solved.
 
-tag v5_02_02 - 29 Apr 2017
+tag `v5_02_02` - 29 Apr 2017
 
 	- The position of a calibration source in axial port feedthrough is now 
           configurable.
 
-tag v5_02_01 - 27 Apr 2017
+tag `v5_02_01` - 27 Apr 2017
 
 	- Same as tag v5_02_00, small bug fixed in the dimensions of a piece of lead
           collimator. 
 
-tag v5_02_00 - 26 Apr 2017
+tag `v5_02_00` - 26 Apr 2017
 
 	- Buffer tube eliminated and reflectivity of hdpe set to 50%.
 	- Lead collimator and shielding and external scintillator
@@ -199,7 +199,7 @@ tag v5_02_00 - 26 Apr 2017
 	via configuration parameters.
 	- Example of configuration files for calibration events added.
 	
-tag v5_01_17 - 4 Apr 2017
+tag `v5_01_17` - 4 Apr 2017
 
 	- Time binning of PMTs passed as a configuration parameter.
 	- Fixed bug in the drift length calculation in the EL gap.
@@ -209,7 +209,7 @@ tag v5_01_17 - 4 Apr 2017
 	- Na22 generator changed to include a probability of ~10% of not having beta+ decay.
 	- First version of Jordi lead shielding + Freddy shielding added to the lateral port.
 	
-tag v5_01_16 - 20 Feb 2017
+tag `v5_01_16` - 20 Feb 2017
 
 	- Fast and slow components of scintillation in GXe changed to most
 	recent values
