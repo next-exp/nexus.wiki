@@ -37,6 +37,8 @@ You just simulated one hundred electrons moving through gaseous xenon at 15 bar 
 In the .init.mac file, the basic characteristics of the job are specified, namely the geometry, the generator, the actions to be used, the physics list.
 
 ```
+/control/execute macros/physics/DefaultPhysicsList.mac
+
 /nexus/RegisterGeometry XeSphere
 
 /nexus/RegisterGenerator SingleParticleGenerator
@@ -66,7 +68,7 @@ executes the bunch of commands related to geometry parameters. If we open the ge
 
 The geometry is a sphere full of gaseous xenon. In this file, the pressure of the gas and the radius of the sphere are specified with their units.
 
-The generation configuration file (macros/generators/SingleParticle.mac) reads:
+The generation configuration file (`macros/generators/SingleParticle.mac`) reads:
 
 ```
 /Generator/SingleParticle/particle e-
@@ -86,7 +88,7 @@ must be used whenever we want to simulate the propagation of particles and their
 
 The parameter 
 ```
-/nexus/persistency/outputFile /path/to/nexus.next
+/nexus/persistency/outputFile nexus.next
 ```
 is the path of the output file of the job. The actual hdf5 file name will be that string + .h5 at the end.
 
@@ -94,9 +96,9 @@ is the path of the output file of the job. The actual hdf5 file name will be tha
 ### A second example: the look-up table generation
 
 
-```./nexus -b -n number_of_photons macros/NEXT100_S2_table.init.mac```
+```./nexus -b -n 1 macros/NEXT100_S2_table.init.mac```
 
-In this job, *number_of_photons* photons are generated in a fixed point.
+In this job, a configurable number of photons are generated in a fixed point.
 
 The macros/NEXT100_S2_table.init.mac file looks like the previous one:
 
