@@ -54,7 +54,7 @@ In the .init.mac file, the basic characteristics of the job are specified, namel
 
 Tha last line executes the .config.mac file, where specific parameters for each part of the simulation are given.
 
-Let's have a look at the config.mac file (macros/nexus_example1.config.mac). The line:
+Let's have a look at the config.mac file (`macros/nexus_example1.config.mac`). The line:
 ```
 /control/execute macros/geometries/XeSphere.mac
 ```
@@ -146,7 +146,7 @@ This generator produces a fixed number of photons with energy distributed accord
 
 This event action allows us to save all events, not just the ones with energy depositions in the active volume.
 
-The macros/NEXT100_S2_table.config.mac reads:
+The `macros/NEXT100_S2_table.config.mac` reads:
 
 ```
 ##### VERBOSITIES #####
