@@ -9,13 +9,14 @@
   * [Coding conventions and style guide][style]
   * [NEXUS tests][tests]
 * Code documentation
-  * [Sensitive detectors][sd]
-  * [Optical properties][op-prop]
-  * [The NEXT-100 geometry][next-100]
-  * [Output format][hdf5]
-  * [User guide][guide]
   * [Actions][actions]
+  * [Generators][generators]
+  * [Optical properties][op-prop]
+  * [Output format][hdf5]
+  * [Sensitive detectors][sd]
   * [Tags][tags]
+  * [The NEXT-100 geometry][next-100]
+  * [User guide][guide]
 
 [home]: https://github.com/nextsw/nexus/wiki
 [general]: https://github.com/nextsw/nexus/wiki/Installing-and-running-nexus
@@ -30,3 +31,4 @@
 [guide]: https://github.com/nextsw/nexus/wiki/User-guide
 [actions]: https://github.com/nextsw/nexus/wiki/Actions
 [tags]: https://github.com/nextsw/nexus/wiki/Tags
+[generators]: https://github.com/next-exp/nexus/wiki/Generators
