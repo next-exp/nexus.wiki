@@ -11,7 +11,7 @@
 * Code documentation
   * [Actions][actions]
   * [Generators][generators]
-  * [Geometries] [geom]
+  * [Geometries][geom]
   * [Optical properties][op-prop]
   * [Output format][hdf5]
   * [Sensitive detectors][sd]
