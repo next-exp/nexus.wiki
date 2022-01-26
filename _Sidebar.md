@@ -11,6 +11,7 @@
 * Code documentation
   * [Actions][actions]
   * [Generators][generators]
+  * [Geometries] [geom]
   * [Optical properties][op-prop]
   * [Output format][hdf5]
   * [Sensitive detectors][sd]
@@ -32,3 +33,4 @@
 [actions]: https://github.com/nextsw/nexus/wiki/Actions
 [tags]: https://github.com/nextsw/nexus/wiki/Tags
 [generators]: https://github.com/next-exp/nexus/wiki/Generators
+[geom]: https://github.com/next-exp/nexus/wiki/Geometries
