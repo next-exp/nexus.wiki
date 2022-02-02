@@ -28,3 +28,6 @@ When using the `G4Exception` class use the following convention:
 
 `G4Exception("[ClassName]", "Function()", Exception, "error message")`
 
+## Git commit style
+ 
+We are using common conventions described, for instance, in [this page](https://cbea.ms/git-commit/).
