@@ -88,7 +88,7 @@ After the installation, you need to have the following environment variables def
 
 ## Installation
 
-There are two different ways of building NEXUS: one uses SCons, and the other one CMake.
+There are two different ways of building NEXUS: SCons and CMake.
 
 ### SCons
 Detailed information on SCons can be found [here](http://www.scons.org/doc/1.3.0/HTML/scons-user.html). To install SCons on your computer:
