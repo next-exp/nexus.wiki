@@ -2,11 +2,15 @@
 
 The NEXUS source can be downloaded from the git repository:
 
-```git clone https://github.com/next-exp/nexus.git```
+```
+git clone https://github.com/next-exp/nexus.git
+```
 
 This command will create a folder names nexus. To get a particular tag, just enter the nexus folder and type:
 
-```git checkout name_of_tag```
+```
+git checkout name_of_tag
+```
 
 ## External dependencies
 
@@ -27,7 +31,9 @@ Download the data files from the Geant4 web page and place them in the `$G4INSTA
 
 Now do 
 
-```cd $G4INSTALL/bin; source geant4.sh```
+```
+cd $G4INSTALL/bin; source geant4.sh
+```
 
 This script will do the following:
 
@@ -56,7 +62,9 @@ NEXUS depends on ROOT for I/O and histogramming. You can download ROOT from [her
 
 Once ROOT is installed, go to the `bin` directory and do:
 
-`source thisroot.sh`
+```
+source thisroot.sh
+```
 
 This script will do the following:
 1. Assign the path of the ROOT top-level directory to the ROOTSYS environment variable.
@@ -87,11 +95,15 @@ Detailed information on SCons can be found [here](http://www.scons.org/doc/1.3.0
 1. Since SCons is written in Python, you must have Python installed on your system. Working with Python 3 is recommended. 
 2. Download the [latest stable version](http://scons.org/pages/download.html) of SCons and uncompress the file.
 3. Move to the resulting folder and type (you may need super-user privileges for this to work): 
-```python setup.py install```
+```
+python setup.py install
+```
 
 To build NEXUS just type: ```scons``` inside the top-level directory. The building script (SConstruct) tries to locate the headers and libraries of all dependencies using pkg-config scripts, the environment variables previously defined or examining common system-paths (`/usr/local`, for instance). Alternatively to defining environment variables, it is possible to pass the locations of the third-party libraries via command line, in the following way:
 
-`scons GEANT4_BINDIR=/path/to/Geant4/bin-directory ROOT_BINDIR=/path/to/root/bin-directory GSL_BINDIR=path/to/gsl/bin-directory HDF5_DIR=/path/to/hdf5/installation-directory`.
+```
+scons GEANT4_BINDIR=/path/to/Geant4/bin-directory ROOT_BINDIR=/path/to/root/bin-directory GSL_BINDIR=path/to/gsl/bin-directory HDF5_DIR=/path/to/hdf5/installation-directory
+```
 
 You can speedup the build using `scons -jN` where N is the number of available cores.
 
@@ -102,19 +114,23 @@ CMake does not build the project, it generates the files needed by your build to
 
 * Create a directory for containing the build. It is not supported to build NEXUS on the source directory. Go to this directory:
 
-```mkdir <builddir>```
-
-```cd <builddir>```
+```
+mkdir <builddir>; cd <builddir>
+```
 
 * Be sure you have the ROOT and GEANT4-related environment variables set as explained above.
 * Execute the cmake command on the shell replacing the various path/to/source with the paths to the top of your source trees:
 
-```cmake -DGSL_ROOT_DIR=/path/to/gsl/installation -DHDF5_ROOT=/path/to/hdf5/installation -DCMAKE_INSTALL_PREFIX=path/to/nexus/source path/to/nexus/source```
+```
+cmake -DGSL_ROOT_DIR=/path/to/gsl/installation -DHDF5_ROOT=/path/to/hdf5/installation -DCMAKE_INSTALL_PREFIX=path/to/nexus/source path/to/nexus/source
+```
 
 CMake will detect your development environment, perform a series of test and generate the files required for building NEXUS.
 
 * After CMake has finished running, type from the build directory:
-```cmake --build .  --target install```.
+```
+cmake --build .  --target install
+```
 
 The --build option tells cmake to invoke the underlying build tool (make, ninja, xcodebuild, msbuild, etc). The underlying build tool can also be invoked directly of course, but the cmake --build command is more portable. On unix systems (with make or ninja) you can speedup the build with `cmake --build . --target install -jN` where N is the number of available cores.
 
@@ -124,10 +140,14 @@ In order to run nexus, be sure to execute the setup script, placed in the `scrip
 
 * If you use a macOS more recent than Mojave (version >= 10.15), you should execute:
 
-`source /path/to/scripts/nexus_setup.zsh`
+```
+source /path/to/scripts/nexus_setup.zsh
+```
 
 * For the rest of operative systems:
 
-`source /path/to/scripts/nexus_setup.sh`
+```
+source /path/to/scripts/nexus_setup.sh
+```
 
 It will set the `NEXUSDIR` variable to the top level directory of the installation. 
