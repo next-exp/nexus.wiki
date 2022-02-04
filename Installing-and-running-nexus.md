@@ -27,7 +27,7 @@ Download the data files from the Geant4 web page and place them in the `$G4INSTA
 
 Now do 
 
-`cd $G4INSTALL/bin; source geant4.sh`
+```cd $G4INSTALL/bin; source geant4.sh```
 
 This script will do the following:
 
