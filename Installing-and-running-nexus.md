@@ -27,7 +27,7 @@ NEXUS is based on Geant4. To install it, see the [Geant4 page](https://geant4.we
 
 Once Geant4 is installed, make sure to have the G4INSTALL environment variable pointing to the top-level Geant4 directory.
 
-Download the data files from the Geant4 web page and place them in the `$G4INSTALL/share/Geant4-11.0.0/data` directory (you have to create it).
+Download the data files from the Geant4 web page and place them in the `$G4INSTALL/share/Geant4-11.0.0/data` directory (you have to create it), if it wasn't done during the compilation step.
 
 Now do 
 
