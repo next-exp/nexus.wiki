@@ -21,47 +21,62 @@ NEXUS depends on the following third-party libraries:
 ### Geant4
 NEXUS is based on Geant4. To install it, see the [Geant4 page](http://geant4.web.cern.ch/geant4/support/userdocuments.shtml). The recommended version is geant4.11.0. A tag >= v7_00_00 is needed to run with this Geant4 release.  A summary of the installation instructions can be found [here](https://github.com/nextsw/nexus/wiki/GEANT4-installation).
 
-Once Geant4 is installed, make sure to have:
-1. G4INSTALL environment variable pointing to the top-level Geant4 directory.
-2. G4INSTALL/bin path added to the PATH variable.
-3. G4INSTALL/lib path added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH if you are on a Mac) variable.
+Once Geant4 is installed, make sure to have the G4INSTALL environment variable pointing to the top-level Geant4 directory.
 
-Also, download the following data files from the Geant4 web page: PhotonEvaporation, G4EMLOW, RadioactiveDecay, G4ENSDFSTATE, G4SAIDDATA, G4NEUTRONXS and G4NDL and make sure to have:
+Download the data files from the Geant4 web page and place them in the `$G4INSTALL/share/Geant4-11.0.0/data` directory (you have to create it).
 
-G4LEVELGAMMADATA environment variable pointing to the directory of the data file PhotonEvaporationv1.
+Now do 
 
-G4LEDATA environment variable pointing to the directory of the data file G4EMLOWv2.
+`cd $G4INSTALL/bin; source geant4.sh`
 
-G4RADIOACTIVEDATA environment variable pointing to the directory of the data file RadioactiveDecayv3.
+This script will do the following:
 
-G4ENSDFSTATEDATA environment variable pointing to the directory of the data file G4ENSDFSTATEv4.
+1. Add `G4INSTALL/bin` path to the PATH environment variable.
 
-G4SAIDXSDATA environment variable pointing to the directory of the data file G4SAIDDATAv5.
+2. Assign the path of the PhotonEvaporation data file to the G4LEVELGAMMADATA environment variable.
 
-G4PARTICLEXSDATA environment variable pointing to the directory of the data file G4PARTICLEXSv6.
+3. Assign the path of the G4EMLOW data file to the G4LEDATA environment variable.
 
-G4NEUTRONHPDATA environment variable pointing to the directory of the data file G4NDLv7.
+4. Assign the path of the RadioactiveDecay data file to the G4RADIOACTIVEDATA environment variable.
 
-where v1, v2, ... must be replaced with the specific version number of each data file. 
+5. Assign the path of the G4ENSDFSTATE data file to the G4ENSDFSTATEDATA environment variable.
+
+6. Assign the path of the G4SAIDDATA data file to the G4SAIDXSDATA environment variable.
+
+7. Assign the path of the G4PARTICLEXS data file to the G4PARTICLEXSDATA environment variable.
+
+8. Assign the path of the G4NDL data file to the G4NEUTRONHPDATA environment variable.
+
+9. Assign the path of the G4INCL data file to the G4INCLDATA environment variable.
+
+Finally, add the `G4INSTALL/lib` path to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) variable.
 
 ### ROOT
-NEXUS depends on ROOT for I/O and histogramming. You can download ROOT from [here](http://root.cern.ch). You should install ROOT version >= 5.14.
-Once ROOT is installed, make sure to have:
-1. ROOTSYS environment variable pointing to the ROOT top-level directory.
-2. ROOTSYS/bin in your PATH variable.
-3. ROOTSYS/lib in your LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable. 
+NEXUS depends on ROOT for I/O and histogramming. You can download ROOT from [here](http://root.cern.ch). You should install a ROOT version >= 6.0.
+
+Once ROOT is installed, go to the `bin` directory and do:
+
+`source thisroot.sh`
+
+This script will do the following:
+1. Assign the path of the ROOT top-level directory to the ROOTSYS environment variable.
+2. Add `ROOTSYS/bin` to the PATH environment variable.
+3. Add `ROOTSYS/lib` to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) environment variable. 
 
 ### gsl
 Since the v5_00_11 tag, NEXUS depends on the GNU Scientific Library for the simulation of double beta decay events. See the [GNU page](http://www.gnu.org/software/gsl/) for the download and installation of gsl.
+
 Once you have gsl installed, make sure you have:
 1. gsl bin directory in your PATH variable.
-2. gsl lib directory in your LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable.
+2. gsl lib directory in your LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) variable.
 
 ### hdf5
-NEXUS has the ability of writing hdf5 output files, therefore depends on the hdf5 library. You can download it from [here](https://www.hdfgroup.org/downloads/hdf5/). After the installation, you need to have the following environment variables defined:
+NEXUS has the ability of writing hdf5 output files, therefore depends on the hdf5 library. You can download it from [here](https://www.hdfgroup.org/downloads/hdf5/). 
+
+After the installation, you need to have the following environment variables defined:
 1. hdf5 lib directory in your HDF5_LIB variable.
 2. hdf5 include directory in your HDF5_INC variable.
-3. hdf5 lib directory added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH) variable.
+3. hdf5 lib directory added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) variable.
 
 ## Installation
 
@@ -74,7 +89,13 @@ Detailed information on SCons can be found [here](http://www.scons.org/doc/1.3.0
 3. Move to the resulting folder and type (you may need super-user privileges for this to work): 
 ```python setup.py install```
 
-To build NEXUS just type: ```scons``` inside the top-level directory. The building script (SConstruct) tries to locate the headers and libraries of all dependencies using pkg-config scripts or examining common system-paths (/usr/local, for instance).
+To build NEXUS just type: ```scons``` inside the top-level directory. The building script (SConstruct) tries to locate the headers and libraries of all dependencies using pkg-config scripts, the environment variables previously defined or examining common system-paths (`/usr/local`, for instance). Alternatively to defining environment variable, it is possible to pass the locations of the third-party libraries via command line, in the following way:
+
+`scons GEANT4_BINDIR=/path/to/Geant4/bin-directory ROOT_BINDIR=/path/to/root/bin-directory GSL_BINDIR=path/to/gsl/bin-directory HDF5_DIR=/path/to/hdf5/installation-directory`.
+
+You can speedup the build using `scons -jN` where N is the number of available cores.
+
+To silence excessive verbosity you can use `scons -s`.
 
 ### CMake
 CMake does not build the project, it generates the files needed by your build tool (GNU make, Ninja, Visual Studio, etc.) for building NEXUS. The following are the basic building instructions for UNIX systems. We use here the command-line, non-interactive CMake interface.
@@ -95,7 +116,7 @@ CMake will detect your development environment, perform a series of test and gen
 * After CMake has finished running, type from the build directory:
 ```cmake --build .  --target install```.
 
-The --build option tells cmake to invoke the underlying build tool (make, ninja, xcodebuild, msbuild, etc). The underlying build tool can also be invoked directly of course, but the cmake --build command is more portable. On unix systems (with make or ninja) you can speedup the build with cmake --build . -- -jN where N is the number of available cores.
+The --build option tells cmake to invoke the underlying build tool (make, ninja, xcodebuild, msbuild, etc). The underlying build tool can also be invoked directly of course, but the cmake --build command is more portable. On unix systems (with make or ninja) you can speedup the build with `cmake --build . --target install -jN` where N is the number of available cores.
 
 ## Running nexus
 
