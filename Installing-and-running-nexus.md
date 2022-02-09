@@ -92,7 +92,7 @@ There are two different ways of building NEXUS: SCons and CMake.
 
 ### SCons
 Detailed information on SCons can be found [here](https://scons.org/documentation.html). To install SCons on your computer:
-1. Since SCons is written in Python, you must have Python installed on your system. Working with Python 3 is recommended. 
+1. You must have Python3 installed on your system. 
 2. Download the [latest stable version](http://scons.org/pages/download.html) of SCons and uncompress the file.
 3. Move to the resulting folder and type (you may need super-user privileges for this to work): 
 ```
