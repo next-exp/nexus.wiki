@@ -119,10 +119,10 @@ mkdir <builddir>; cd <builddir>
 ```
 
 * Be sure you have the ROOT and GEANT4-related environment variables set as explained above.
-* Execute the cmake command on the shell replacing the various path/to/source with the paths to the top of your source trees:
+* Execute the cmake command on the shell replacing the various path/to/software with the paths to the top of your source trees:
 
 ```
-cmake -DGSL_ROOT_DIR=/path/to/gsl/installation -DHDF5_ROOT=/path/to/hdf5/installation -DCMAKE_INSTALL_PREFIX=path/to/nexus/source path/to/nexus/source
+cmake -DGSL_ROOT_DIR=/path/to/gsl/installation -DHDF5_ROOT=/path/to/hdf5/installation -DCMAKE_INSTALL_PREFIX=path/to/nexus/installation/folder/ path/to/nexus/
 ```
 
 CMake will detect your development environment, perform a series of test and generate the files required for building NEXUS.
