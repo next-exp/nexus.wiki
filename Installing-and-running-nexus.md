@@ -110,28 +110,13 @@ You can speedup the build using `scons -jN` where N is the number of available c
 To silence excessive verbosity you can use `scons -s`.
 
 ### CMake
-CMake does not build the project, it generates the files needed by your build tool (GNU make, Ninja, Visual Studio, etc.) for building NEXUS. The following are the basic building instructions for UNIX systems. We use here the command-line, non-interactive CMake interface.
+Before running CMake, make sure you have at least version 3.13. The following are the basic building instructions for UNIX systems using the command-line, non-interactive CMake interface. We will assume nexus has been cloned in a directory named `/path/to/nexus`. Be sure you have run the ROOT and GEANT4 configuration scripts. 
 
-* Create a directory for containing the build. It is not supported to build NEXUS on the source directory. Go to this directory:
-
+To configure the build, use the following commands:
 ```
-mkdir <builddir>; cd <builddir>
+cmake -DGSL_ROOT_DIR=/path/to/gsl -DHDF5_ROOT=/path/to/hdf5 -DCMAKE_INSTALL_PREFIX=/path/to/nexus -S . -B /path/to/nexus/build
+cmake --build /path/to/nexus/build --target install
 ```
-
-* Be sure you have the ROOT and GEANT4-related environment variables set as explained above.
-* Execute the cmake command on the shell replacing the various path/to/software with the paths to the top of your source trees:
-
-```
-cmake -DGSL_ROOT_DIR=/path/to/gsl/installation -DHDF5_ROOT=/path/to/hdf5/installation -DCMAKE_INSTALL_PREFIX=path/to/nexus/installation/folder/ path/to/nexus/
-```
-
-CMake will detect your development environment, perform a series of test and generate the files required for building NEXUS.
-
-* After CMake has finished running, type from the build directory:
-```
-cmake --build .  --target install
-```
-
 The --build option tells cmake to invoke the underlying build tool (make, ninja, xcodebuild, msbuild, etc). The underlying build tool can also be invoked directly of course, but the cmake --build command is more portable. On unix systems (with make or ninja) you can speedup the build with `cmake --build . --target install -jN` where N is the number of available cores.
 
 ## Running nexus
