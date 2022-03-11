@@ -82,9 +82,10 @@ Once you have gsl installed, make sure you have:
 NEXUS has the ability of writing hdf5 output files, therefore depends on the hdf5 library. You can download it from [here](https://www.hdfgroup.org/downloads/hdf5/). 
 
 After the installation, you need to have the following environment variables defined:
-1. hdf5 lib directory in your HDF5_LIB variable.
-2. hdf5 include directory in your HDF5_INC variable.
-3. hdf5 lib directory added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) variable.
+1. hdf5 installation directory in your HDF5_DIR variable.
+2. hdf5 lib directory in your HDF5_LIB variable.
+3. hdf5 include directory in your HDF5_INC variable.
+4. hdf5 lib directory added to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) variable.
 
 ## Installation
 
