@@ -25,7 +25,7 @@ NEXUS depends on the following third-party libraries:
 ### Geant4
 NEXUS is based on Geant4. To install it, see the [Geant4 page](https://geant4.web.cern.ch/support/download). The recommended version is geant4.11.0. A NEXUS tag >= v7_00_00 is needed to run with this Geant4 release.  A summary of the installation instructions can be found [here](https://github.com/nextsw/nexus/wiki/GEANT4-installation).
 
-Once Geant4 is installed, make sure to have the G4INSTALL environment variable pointing to the top-level Geant4 directory.
+Once Geant4 is installed, make sure to have the G4INSTALL environment variable pointing to the Geant4 installation directory.
 
 Download the data files from the Geant4 web page and place them in the `$G4INSTALL/share/Geant4-11.0.0/data` directory (you have to create it), if it wasn't done during the compilation step.
 
