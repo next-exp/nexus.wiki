@@ -2,7 +2,7 @@ The user can specify how nexus behaves in a per Run / Event / Tracking / Steppin
 
 These parameters must be set into the `.init` file, and in case anyone had associated parameters, they should be added in the `.config` file.
 
-In the following, we enumerate the different classes together with their available options, and their meanings. 
+## List of actions with their parameters 
 
 * **/nexus/RegisterRunAction**
 
@@ -45,3 +45,6 @@ In the following, we enumerate the different classes together with their availab
 > [_DefaultStackingAction_] -> Not used at the moment.
 
 
+## Interplay among different actions
+
+If you are using `DefaultEventAction`, because you want to save only events that deposit energy a given range, you need to use also `DefaultTrackingAction`, because the calculation of the energy deposition in the former is done using information which is stored in the latter.
