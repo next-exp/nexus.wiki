@@ -1,6 +1,6 @@
 The user can specify how nexus behaves in a per Run / Event / Tracking / Stepping / Stacking basis, via configuration parameters.
 
-These parameters must be set into the ".init" file, and in case anyone had associated parameters, they should be added in the ".config" file.
+These parameters must be set into the `.init` file, and in case anyone had associated parameters, they should be added in the `.config` file.
 
 In the following, we enumerate the different classes together with their available options, and their meanings. 
 
@@ -10,15 +10,13 @@ In the following, we enumerate the different classes together with their availab
 
 * **/nexus/RegisterEventAction**
 
-> [_DefaultEventAction_] -> It prints the number of simulated events and it stores the events whose deposited energy (Edep) is between certain limits: (Edep > energy_threshold) & (Edep < energy_max).
+> [_DefaultEventAction_] -> It prints the number of simulated events and it stores the events whose deposited energy is in a given range.
 >
-> The way to set the energy limits is by adding in the ".config" file:
-> /Actions/DefaultEventAction/energy_threshold 2.3 MeV
-> /Actions/DefaultEventAction/max_energy       3.0 MeV
+> The way to set the energy limits is by adding in the `.config` file:
+> /Actions/DefaultEventAction/min_energy 2.3 MeV
+> /Actions/DefaultEventAction/max_energy 3.0 MeV
 >
-> Notice that, when simulating events with Edep = 0. (when simulating scintillation light for instance), this option won't store any event, as their Edep won't fulfill (Edep > 0.0). In these cases, use the "SaveAllEventAction" option.
->
-> [_SaveAllEventAction_] -> It prints the number of simulated events and store them independently of the deposited energy.
+> Notice that, when simulating events that don't deposit any energy (when simulating scintillation light for instance), this option won't store any event. In these cases, one should use the default event action provided by Geant4. This is achieved simply by not specifying any event action in the `.init` file.
 >
 > [_MuonsEventAction_] -> Based on the Default action, and modified to generate control histograms related with muons generation.
 
