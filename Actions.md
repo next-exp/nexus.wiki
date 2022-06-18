@@ -26,7 +26,7 @@ In the following, we enumerate the different classes together with their availab
 >
 > [_OpticalTrackingAction_] -> It stores all the trajectories, included those from optical photons and ionization electrons. They yield much bigger output files than DefaultTrackingAction option.
 >
-> [_ValidationTrackingAction_] -> Based on the Default action, it saves ROOT histograms with the energy of the gammas produced in the simulation. Its purpose is to compare these histograms across different versions of GEANT4.
+> [_ValidationTrackingAction_] -> Based on the Default action, it saves a file with the binned energy of the gammas produced in the simulation. Its purpose is to compare these histograms across different versions of GEANT4.
 
 * **/nexus/RegisterSteppingAction**
 
@@ -34,7 +34,7 @@ In the following, we enumerate the different classes together with their availab
 >
 > [_SaveAllSteppingAction_] -> It stores all the steps information of the specified particles in the specified volumes. It yields huge output files.
 >
-> The way to set the list of particles and volumes is by adding in the ".config" file:
+> The way to set the list of particles and volumes is by adding in the `.config` file:
 >/Actions/SaveAllSteppingAction/select_particle e-
 >/Actions/SaveAllSteppingAction/select_particle gamma
 >/Actions/SaveAllSteppingAction/select_volume   ACTIVE     #    full match
