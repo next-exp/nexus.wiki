@@ -57,19 +57,6 @@ This script will do the following:
 
 Finally, add the `G4INSTALL/lib` path to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) variable.
 
-### ROOT
-NEXUS depends on ROOT for I/O and histogramming. You can download ROOT from [here](http://root.cern.ch). You should install a ROOT version >= 6.0.
-
-Once ROOT is installed, go to the `bin` directory and do:
-
-```
-source thisroot.sh
-```
-
-This script will do the following:
-1. Assign the path of the ROOT top-level directory to the ROOTSYS environment variable.
-2. Add `ROOTSYS/bin` to the PATH environment variable.
-3. Add `ROOTSYS/lib` to the LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH for macOS) environment variable. 
 
 ### gsl
 Since the v5_00_11 tag, NEXUS depends on the GNU Scientific Library for the simulation of double beta decay events. See the [GNU page](http://www.gnu.org/software/gsl/) for the download and installation of gsl.
