@@ -20,19 +20,19 @@
   * [The NEXT-100 geometry][next-100]
   * [User guide][guide]
 
-[home]: https://github.com/nextsw/nexus/wiki
+[home]: https://github.com/next-exp/nexus/wiki
 [fastfull]: https://github.com/next-exp/nexus/wiki/Fast-and-full-simulation
-[general]: https://github.com/nextsw/nexus/wiki/Installing-and-running-nexus
-[g4]: https://github.com/nextsw/nexus/wiki/GEANT4-installation
-[theta]: https://github.com/nextsw/nexus/wiki/NEXUS-on-theta@alcf
-[style]: https://github.com/nextsw/nexus/wiki/Coding-conventions-and-style-guide
-[next-100]: https://github.com/nextsw/nexus/wiki/The-NEXT-100-geometry
-[sd]: https://github.com/nextsw/nexus/wiki/Sensitive-detectors
-[op-prop]: https://github.com/nextsw/nexus/wiki/Setting-optical-properties
-[hdf5]: https://github.com/nextsw/nexus/wiki/Output-format
-[tests]: https://github.com/nextsw/nexus/wiki/Running-nexus-tests
-[guide]: https://github.com/nextsw/nexus/wiki/User-guide
-[actions]: https://github.com/nextsw/nexus/wiki/Actions
-[tags]: https://github.com/nextsw/nexus/wiki/Tags
+[general]: https://github.com/next-exp/nexus/wiki/Installing-and-running-nexus
+[g4]: https://github.com/next-exp/nexus/wiki/GEANT4-installation
+[theta]: https://github.com/next-exp/nexus/wiki/NEXUS-on-theta@alcf
+[style]: https://github.com/next-exp/nexus/wiki/Coding-conventions-and-style-guide
+[next-100]: https://github.com/next-exp/nexus/wiki/The-NEXT-100-geometry
+[sd]: https://github.com/next-exp/nexus/wiki/Sensitive-detectors
+[op-prop]: https://github.com/next-exp/nexus/wiki/Setting-optical-properties
+[hdf5]: https://github.com/next-exp/nexus/wiki/Output-format
+[tests]: https://github.com/next-exp/nexus/wiki/Running-nexus-tests
+[guide]: https://github.com/next-exp/nexus/wiki/User-guide
+[actions]: https://github.com/next-exp/nexus/wiki/Actions
+[tags]: https://github.com/next-exp/nexus/wiki/Tags
 [generators]: https://github.com/next-exp/nexus/wiki/Generators
 [geom]: https://github.com/next-exp/nexus/wiki/Geometries
