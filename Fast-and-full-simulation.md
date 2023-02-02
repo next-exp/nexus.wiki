@@ -21,4 +21,4 @@ Here you can find two examples of configuration files for both cases:
 ### config file
 <img width="362" alt="image" src="https://user-images.githubusercontent.com/8114436/216379740-34bd07b2-34ee-49d3-9a10-762bdcf4723f.png">
 
-For more information on the parameters of the configuration files, please, refer to the slides of [the nexus course](https://next.ific.uv.es/DocDB/0013/001329/002/NexusCourseDay2.pdf)
+For more information on the parameters of the configuration files, please, refer to the slides of [the nexus course](https://next.ific.uv.es/DocDB/0013/001329/002/NexusCourseDay2.pdf).
