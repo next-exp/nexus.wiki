@@ -10,6 +10,7 @@
   * [NEXUS tests][tests]
 * Code documentation
   * [Actions][actions]
+  * [Fast and full simulation][fastfull]
   * [Generators][generators]
   * [Geometries][geom]
   * [Optical properties][op-prop]
@@ -20,6 +21,7 @@
   * [User guide][guide]
 
 [home]: https://github.com/nextsw/nexus/wiki
+[fastfull]: https://github.com/next-exp/nexus/wiki/Fast-and-full-simulation
 [general]: https://github.com/nextsw/nexus/wiki/Installing-and-running-nexus
 [g4]: https://github.com/nextsw/nexus/wiki/GEANT4-installation
 [theta]: https://github.com/nextsw/nexus/wiki/NEXUS-on-theta@alcf
