@@ -31,3 +31,9 @@ When using the `G4Exception` class use the following convention:
 ## Git commit style
  
 We are using common conventions described, for instance, in [this page](https://cbea.ms/git-commit/).
+
+## Tags
+
+NEXUS tags have this format: vX_Y_Z.
+X is incremented when a major change is introduced, or when it breaks backward compatibility.
+Y is incremented when a new functionality is added to the code (for instance, a new geometry, or a new generator) and Z is incremented when a bug of an already existing functionality is fixed.
