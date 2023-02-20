@@ -17,7 +17,6 @@ git checkout name_of_tag
 NEXUS depends on the following third-party libraries:
 
 * Geant4
-* ROOT
 * gsl
 * hdf5
 
