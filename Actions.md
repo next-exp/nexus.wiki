@@ -22,6 +22,7 @@ These parameters must be set into the `.init` file, and in case anyone had assoc
 
 * **/nexus/RegisterTrackingAction**
 
+To store particles in the output file is necessary to use one of the following tracking actions.
 > [_DefaultTrackingAction_] -> It stores all the trajectories except those from optical photons and ionization electrons.
 >
 > [_OpticalTrackingAction_] -> It stores all the trajectories, included those from optical photons and ionization electrons. They yield much bigger output files than DefaultTrackingAction option.
