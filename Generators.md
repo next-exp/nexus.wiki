@@ -14,20 +14,16 @@ It simulates an electron and a positron from the same vertex, with total kinetic
 
 **IonGenerator**
 
-It is the primary generator for events consisting in the decay of a radioactive ion. The user must specify via configuration parameters
-the atomic number, mass number and energy level of the isotope of interest.
+It is the primary generator for events consisting in the decay of a radioactive ion. The user must specify
+the atomic number, mass number and energy level of the isotope of interest, via configuration parameters.
 
 **Kr83mGenerator**
 
 It is the primary generator for the decay chain of the isomeric state krypton 83.
 
-**MuonAngleGenerator**
-
-It simulates muons following an angular distribution measured in the LSC.
-
 **MuonGenerator**
 
-It generates muons following the angular distribution at sea level. It was used for the DEMO detector. Angles are saved to be plotted later.
+It simulates muons which can follow an angular distribution provided through an external file.
 
 **Na22Generator**
 
