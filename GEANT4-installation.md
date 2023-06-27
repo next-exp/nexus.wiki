@@ -1,4 +1,4 @@
-To install GEANT4, get the latest distribution from the [Geant4 page](http://geant4.web.cern.ch/geant4/support/download.shtml). Unpack the GEANT4 source package to a location of your choice, let's call it /path/to/geant4. Create now a different directory for the configuration and building of GEANT4 and move to it:
+To install GEANT4, get the latest distribution from the [Geant4 page](https://geant4.web.cern.ch/download/11.1.2.html). Unpack the GEANT4 source package to a location of your choice, let's call it /path/to/geant4. Create now a different directory for the configuration and building of GEANT4 and move to it:
 
 ```mkdir geant4-build```
 
