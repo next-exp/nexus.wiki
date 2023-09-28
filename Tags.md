@@ -1,8 +1,30 @@
-tag `v7_03_00` - 12 Sep 2022
+tag `v7_05_00` - 26 Apr 2023
+
+        - Add features to the actions that saves all steps
+        - Fix electroluminescence generation to work properly with Geant4.11.1
+
+tag `v7_04_00` - 15 Mar 2023
+
+        - Fix bug in TPB optical properties
+        - Add double electron capture generator
+        - Add polished Al material
+        - Create functions for random sampling from arbitrary distribution
+        - Modify validation tracking action to use different file format than .root
+        - Adapt code to Geant4.11.1
+
+tag `v7_03_01` - 21 Feb 2023
+
+        - Add a new class for the LSC shielding to be used with NEW
+        - Fix bug in materials.
+
+tag `v7_03_00` - 10 Nov 2022
 
         - Remove SaveAllEventAction class
         - Fix muon generator to simulate muons only from above the LSC floor
         - Change event ID type in output files to avoid overflow later
+        - Add new geometry and generator to simulate the black box studies
+        - Add new materials for fibers
+        - Fix bug in hit numbering for tracks crossing two sensitive detectors
 
 tag `v7_02_00` - 3 May 2022
 
