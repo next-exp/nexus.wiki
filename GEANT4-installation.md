@@ -10,7 +10,7 @@ Now, configure the build with the following command:
 
 where `/path/to/geant4/install` is the path to the installation directory and `/path/to/geant4` is the path to the source directory. You may want to install GEANT4 in the source directory, in which case both paths are the same. The GEANT4_USE_OPENGL_X11 option enables us to use the interactive mode of nexus, while the GEANT4_INSTALL_DATA option downloads and installs the data files in the `$G4INSTALL/share/Geant4-x.y.z/data` folder. In case the download gets stuck, you can just remove the option and download the files by hand.
 
-If you want to use Qt, you need to add the `-DGEANT4_USE_QT=ON` and the -DCMAKE_PREFIX_PATH=/path/to/Qt/installation flags.
+If you want to use Qt, you need to add the `-DGEANT4_USE_QT=ON` and the `-DCMAKE_PREFIX_PATH=/path/to/Qt/installation` flags.
 
 In some systems, it is possible that an external installation of Expat is missing and an error is issued during the configuration. In that case, simply turn off the use of external Expat library with the `-DGEANT4_USE_SYSTEM_EXPAT=OFF` option, and GEANT4 will be built with its internal one:
 
