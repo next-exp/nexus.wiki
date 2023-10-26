@@ -138,13 +138,7 @@ This is necessary whenever we want to simulate optical photons.
 
 This generator produces a fixed number of photons with energy distributed according to the scintillation spectrum of the material where they are generated.
 
-- We are using an event action different from the default one:
-
-```
-/nexus/RegisterEventAction SaveAllEventAction
-```
-
-This event action allows us to save all events, not just the ones with energy depositions in the active volume.
+- We don't specify any custom event action. because we want to save all events (default behaviour in Geant4).
 
 The `macros/NEXT100_S2_table.config.mac` reads:
 
