@@ -8,6 +8,7 @@ These parameters must be set into the `.init` file, and in case anyone had assoc
 
 [_DefaultRunAction_] -> Just prints RUN start / end messages.
 
+
 **/nexus/RegisterEventAction**
 
 [_DefaultEventAction_] -> It prints the number of simulated events and it stores the events whose deposited energy is in a given range.
