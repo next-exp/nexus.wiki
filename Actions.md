@@ -6,7 +6,7 @@ These parameters must be set into the `.init` file, and in case anyone had assoc
 
 * **/nexus/RegisterRunAction**
 
-> [_DefaultRunAction_] -> Just prints RUN start / end messages.
+[_DefaultRunAction_] -> Just prints RUN start / end messages.
 
 * **/nexus/RegisterEventAction**
 
