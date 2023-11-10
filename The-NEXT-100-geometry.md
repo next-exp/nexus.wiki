@@ -6,7 +6,11 @@ There are three fundamental dimensions that are used in more than one class in t
 
 - The distance between the gate and the surface of the tracking plane (TP).
 - The distance between the gate and the surface of the sapphire windows.
-- The length of the step that is cut out in the bars of the inner coper shielding, in the energy plane (EP) side.
+- The length of the step that is cut out in the bars of the inner copper shielding, in the energy plane (EP) side.
+
+Additionally, there is a fourth fundamental dimension, which does not appear in the code, but it is used to adjust volume positions in several place, i.e., the distance between the surface of the EP copper plate and the teflon reflectors (24.8 mm).
+
+In the current version of the code, the meshes are simulated as dielectric of arbitrary thickness; this thickness is also propagated throughout the code to place all the inner volumes correctly.
 
 ## Energy plane
 
