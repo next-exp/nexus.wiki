@@ -12,6 +12,12 @@ Additionally, there is a fourth fundamental dimension, which does not appear in 
 
 In the current version of the code, the meshes are simulated as dielectric of arbitrary thickness; this thickness is also propagated throughout the code to place all the inner volumes correctly.
 
+In this picture, a global view of the main elements of the geometry is shown.
+
+![01-Medidas 2D anodo_gate_catodo](https://github.com/next-exp/nexus/assets/8114436/6b70822d-5dd5-4434-b0d0-867213b117d9)
+
+
+
 ## Vessel
 
 The vessel is a union of several volumes, as explained in 
