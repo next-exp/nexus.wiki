@@ -22,6 +22,8 @@ The vessel is a union of several volumes, as explained in
 3. We cut out two thin cylinders from the xenon volume, in the place where the inner part of the EP flange goes.
 4. We place the xenon volume inside the stainless steel one.
 
+This way, the inner part of the EP flange emerges as the part of the inner volume of the vessel which is not occupied by xenon.
+
 
 ## Energy plane
 
@@ -30,3 +32,8 @@ The following simplifications have been done:
 *  Only the central hole for the gas flow has been simulated. The other three ones (close to the borders) are not straight, but they bend at roughly the middle of the copper thickness, and we have decided not to simulate them.
 *  The PMT bases are made of two different pieces: only the internal part is being simulated, which contains pins and resistors. The external part (dirtier, which contains the capacitors) is supposed to be placed on top of the huts, which are also cut diagonally. However, in the simulation the huts are not cut, and the external part of the bases is not simulated. A generator behind the copper huts is used to simulate their rejection factor.
 *  The screws of the sapphire windows are not being simulated. Their activity must be added either to the windows (worst case) or to the copper (best case). 
+
+
+## Field cage
+
+The frames that holds the anode mesh has a smaller dimension in `z` to avoid overlapping with the SiPM teflon masks. In the real detector, the masks on the borders of the tracking plane are cut to fit within the anode frame. Simulating this would add significant complication to the geometry; since the SiPMs which are not covered by the masks are very unlikely to detect any optical photons, we have left the masks uncut and reduced the thickness of the frame to fit them.
