@@ -1,5 +1,5 @@
 ## General considerations
-The geometry of NEXT-100 is very complex and this page has the aim of explaining the assumptions and the simplifications that have been made w.r.t. the technical drawings, to be able to run simulations efficiently.
+The geometry of NEXT-100 is complex and this page has the aim of explaining the assumptions and the simplifications that have been made w.r.t. the technical drawings, to be able to run simulations efficiently.
 
 The 0 of the `z` axis (axis of the TPC) in the global reference frame is placed at the beginning of the drift volume and is usually referred to as `gate`.
 There are three fundamental dimensions that are used in more than one class in the code to place the different volumes correctly relatively to each other, i.e.:
