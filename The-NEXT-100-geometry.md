@@ -8,9 +8,20 @@ There are three fundamental dimensions that are used in more than one class in t
 - The distance between the gate and the surface of the sapphire windows.
 - The length of the step that is cut out in the bars of the inner copper shielding, in the energy plane (EP) side.
 
-Additionally, there is a fourth fundamental dimension, which does not appear in the code, but it is used to adjust volume positions in several place, i.e., the distance between the surface of the EP copper plate and the teflon reflectors (24.8 mm).
+Additionally, there is a fourth fundamental dimension, which does not appear in the code, but is used to adjust volume positions in several places, i.e., the distance between the surface of the EP copper plate and the teflon reflectors (24.8 mm).
 
 In the current version of the code, the meshes are simulated as dielectric of arbitrary thickness; this thickness is also propagated throughout the code to place all the inner volumes correctly.
+
+## Vessel
+
+The vessel is a union of several volumes, as explained in 
+[this document](https://github.com/next-exp/nexus/files/13320076/next100vessel.pdf). The flanges are simulated simply as external volumes; however, the EP flange has a part that goes inside the vessel, which holds the EP plate. To simulate this we do the following:
+
+1. We build a solid cylinder made of stainless steel.
+2. We build a smaller cylinder made of xenon.
+3. We cut out two thin cylinders from the xenon volume, in the place where the inner part of the EP flange goes.
+4. We place the xenon volume inside the stainless steel one.
+
 
 ## Energy plane
 
