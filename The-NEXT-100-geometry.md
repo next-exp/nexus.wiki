@@ -50,8 +50,10 @@ The following simplifications have been done:
 
   We implement this displacement in the simulation, moving all these volumes rigidly away from the center of their mother volume (the gas of the vessel). However, due to the simplifications of the geometry (i.e., the ICS is a hollow cylinder, rather than made of bars with slightly different thicknesses), the distances between each stave and the ICS do not reproduce exactly those measured in the lab (the red numbers in the picture). We think that the approximation is the best we can do, given the limitation of the simulation. 
 
+Warning: the anode and gate rings and the EL gap are not displaced! 
+
 * The frame that holds the anode mesh is simulated with a smaller dimension in `z` to avoid overlapping with the SiPM teflon masks. In the real detector, the masks on the borders of the tracking plane are cut to fit within the anode frame. Simulating this would add significant complication to the geometry; since the SiPMs which are not covered by the masks are very unlikely to detect any optical photons, we have left the masks uncut and reduced the thickness of the frame to fit them.
 
 ## Vertex generation
 
-The vertex generators are defined w.r.t. the mother volume of their geometry. For instance, all the vertex generators of the tracking and energy plane and the field cage are defined w.r.t. the gas inside the vessel. Since the gas is displaced to obtain an active volume centred in the TPC axis, one needs to translate back the vertices to the global reference frame. This is done in the `Next100` class, in the `GenerateVertex()` function, before returning the vertex.
+The vertex generators are defined w.r.t. the mother volume of their geometry. For instance, all the vertex generators of the tracking and energy plane and the field cage are defined w.r.t. the gas inside the vessel. Since the gas is displaced to obtain an active volume centred in the TPC axis, one needs to translate the vertices, too, to the global reference frame. This is done in the `Next100` class, in the `GenerateVertex()` function, before returning the vertex.
