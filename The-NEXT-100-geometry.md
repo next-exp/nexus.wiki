@@ -10,9 +10,9 @@ There are three fundamental `z` dimensions that are used in more than one class 
 
 Additionally, there is a fourth fundamental dimension, which does not appear in the code, but is used to adjust volume positions in several places, i.e., the distance between the surface of the EP copper plate and the teflon reflectors (24.8 mm).
 
-The field cage volumes are displaced from the TPC axis. In order to keep the active volume in the center of the global reference frame, the volume that contains all the other volumes (the lead castle or Hall A, depending on the type of simulation) is moved by this displacement.
-
 In the current version of the code, the meshes are simulated as dielectric of arbitrary thickness; this thickness is also propagated throughout the code to place all the inner volumes correctly.
+
+The field cage volumes are displaced from the TPC axis. In order to keep the active volume in the center of the global reference frame, the volume that contains all the other volumes (the lead castle or Hall A, depending on the type of simulation) is moved by this displacement.
 
 In this picture, a global view of the main elements of the geometry is shown.
 
