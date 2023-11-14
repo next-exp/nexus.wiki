@@ -2,13 +2,15 @@
 The geometry of NEXT-100 is complex and this page has the aim of explaining the assumptions and the simplifications that have been made w.r.t. the technical drawings, to be able to run simulations efficiently.
 
 The 0 of the `z` axis (axis of the TPC) in the global reference frame is placed at the beginning of the drift volume and is usually referred to as `gate`.
-There are three fundamental dimensions that are used in more than one class in the code to place the different volumes correctly relatively to each other, i.e.:
+There are three fundamental `z` dimensions that are used in more than one class in the code to place the different volumes correctly relatively to each other, i.e.:
 
 - The distance between the gate and the surface of the tracking plane (TP).
 - The distance between the gate and the surface of the sapphire windows.
 - The length of the step that is cut out in the bars of the inner copper shielding, in the energy plane (EP) side.
 
 Additionally, there is a fourth fundamental dimension, which does not appear in the code, but is used to adjust volume positions in several places, i.e., the distance between the surface of the EP copper plate and the teflon reflectors (24.8 mm).
+
+The field cage volumes are displaced from the TPC axis. In order to keep the active volume in the center of the global reference frame, the volume that contains all the other volumes (the lead castle or Hall A, depending on the type of simulation) is moved by this displacement.
 
 In the current version of the code, the meshes are simulated as dielectric of arbitrary thickness; this thickness is also propagated throughout the code to place all the inner volumes correctly.
 
@@ -42,10 +44,10 @@ The following simplifications have been done:
 
 ## Field cage
 
-The volumes which make up the FC (active, buffer, cathode ring, field rings, ring holders, teflon panels, hdpe) are displaced a few mm towards negative x/y, w.r.t. the TPC axis, due to the presence of a double hdpe semicylinder covering only less than half of the circumference, as shown in the following picture. 
+* The volumes which make up the FC (active, buffer, cathode ring, field rings, ring holders, teflon panels, hdpe) are displaced a few mm towards negative x/y, w.r.t. the TPC axis, due to the presence of a double hdpe semicylinder covering only less than half of the circumference, as shown in the following picture. 
 
 ![image](https://github.com/next-exp/nexus/assets/8114436/90f04e53-ad34-467c-b753-f50744a3c53f)
 
 We implement this displacement in the simulation, moving all these volumes rigidly away from the center of their mother volume (the gas of the vessel). However, due to the simplifications of the geometry (i.e., the ICS is a hollow cylinder, rather than made of bars with slightly different thicknesses), the distances between each stave and the ICS do not reproduce exactly those measured in the lab (the red numbers in the picture). We think that the approximation is the best we can do, given the limitation of the simulation. 
 
-The frame that holds the anode mesh is simulated with a smaller dimension in `z` to avoid overlapping with the SiPM teflon masks. In the real detector, the masks on the borders of the tracking plane are cut to fit within the anode frame. Simulating this would add significant complication to the geometry; since the SiPMs which are not covered by the masks are very unlikely to detect any optical photons, we have left the masks uncut and reduced the thickness of the frame to fit them.
+* The frame that holds the anode mesh is simulated with a smaller dimension in `z` to avoid overlapping with the SiPM teflon masks. In the real detector, the masks on the borders of the tracking plane are cut to fit within the anode frame. Simulating this would add significant complication to the geometry; since the SiPMs which are not covered by the masks are very unlikely to detect any optical photons, we have left the masks uncut and reduced the thickness of the frame to fit them.
