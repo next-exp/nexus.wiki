@@ -42,7 +42,7 @@ The following simplifications have been done:
 
 ## Field cage
 
-The volumes which make up the FC (active, buffer, cathode ring, field rings, ring holders, teflon panels, hdpe) are displaced a few mm towards negative x/y, compared with the TPC axis, due to the presence of a double hdpe semicylinder covering only less than half of the circumference, as shown in the following picture. 
+The volumes which make up the FC (active, buffer, cathode ring, field rings, ring holders, teflon panels, hdpe) are displaced a few mm towards negative x/y, w.r.t the TPC axis, due to the presence of a double hdpe semicylinder covering only less than half of the circumference, as shown in the following picture. 
 
 ![image](https://github.com/next-exp/nexus/assets/8114436/90f04e53-ad34-467c-b753-f50744a3c53f)
 
