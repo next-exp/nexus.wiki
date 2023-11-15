@@ -52,6 +52,8 @@ The following simplifications have been done:
 
 Warning: the anode and gate rings and the EL gap are not displaced! 
 
+* From the pictures taken during the installation, it seems that the hdpe cylinder is more tightly close to the staves than what appears in the technical drawings. Therefore, we reduce the radius of the hdpe, while keeping its real thickness; this reduction is the largest possible not to have volume overlaps. This way, we are able to displace the FC volumes of a distance as close as possible to that measured in the lab, without volume overlaps.
+
 * The frame that holds the anode mesh is simulated with a smaller dimension in `z` to avoid overlapping with the SiPM teflon masks. In the real detector, the masks on the borders of the tracking plane are cut to fit within the anode frame. Simulating this would add significant complication to the geometry; since the SiPMs which are not covered by the masks are very unlikely to detect any optical photons, we have left the masks uncut and reduced the thickness of the frame to fit them.
 
 ## Vertex generation
