@@ -1,6 +1,6 @@
 In this page, the format of the hdf5 output files of nexus is described.
 
-There is one group named 'MC' and five tables:
+In all kinds of files there is a group named 'MC' and five tables:
 
 ```
 /MC/configuration
@@ -104,3 +104,5 @@ Finally, the **sns_position** table contains, as its own name says, the xyz posi
 2          2       PmtR11410    6.893655e+01  -12.155373  670.099976
 ...
 ```
+
+In some specific runs, an additional group is created, `DEBUG` with the `steps` table, where all the information about individual steps of the particles is stored. Each line provides the ID of the particle, its name, the ID of the particular step, the volumes where the step starts and ends (`initial` and `final`), the points where the steps starts and ends and the time.
