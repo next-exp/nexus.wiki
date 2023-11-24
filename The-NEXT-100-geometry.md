@@ -32,6 +32,8 @@ The vessel is a union of several volumes, as explained in
 
 This way, the inner part of the EP flange emerges as the part of the inner volume of the vessel which is not occupied by xenon.
 
+The `PORT_Nx` regions are points on the inner bottom of the corresponding ports, if no source is instantiated. If the Th source (or any other in the future) is placed in the detector, the regions correspond to the active volume of the source, in the corresponding port, placed as inside as possible.
+
 
 ## Energy plane
 
