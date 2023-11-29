@@ -103,8 +103,8 @@ To configure the build, use the following commands:
 ```
 cd /path/to/nexus
 mkdir build
-cmake -DGSL_ROOT_DIR=/path/to/gsl -DHDF5_ROOT=/path/to/hdf5 -DCMAKE_INSTALL_PREFIX=/path/to/nexus -S . -B /path/to/nexus/build
-cmake --build /path/to/nexus/build --target install
+cmake -DGSL_ROOT_DIR=/path/to/gsl -DHDF5_ROOT=/path/to/hdf5 -DCMAKE_INSTALL_PREFIX=/path/to/nexus -S . -B build
+cmake --build build --target install
 ```
 The --build option tells cmake to invoke the underlying build tool (make, ninja, xcodebuild, msbuild, etc). The underlying build tool can also be invoked directly of course, but the cmake --build command is more portable. On unix systems (with make or ninja) you can speedup the build with `cmake --build . --target install -jN` where N is the number of available cores.
 
