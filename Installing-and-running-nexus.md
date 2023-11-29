@@ -97,11 +97,12 @@ You can speedup the build using `scons -jN` where N is the number of available c
 To silence excessive verbosity you can use `scons -s`.
 
 ### CMake
-Before running CMake, make sure you have at least version 3.13. The following are the basic building instructions for UNIX systems using the command-line, non-interactive CMake interface. We will assume nexus has been cloned in a directory named `/path/to/nexus` and you have created a folder named `build` under the same path. Be sure you have run the GEANT4 configuration script. 
+Before running CMake, make sure you have at least version 3.13. The following are the basic building instructions for UNIX systems using the command-line, non-interactive CMake interface. We will assume nexus has been cloned in a directory named `/path/to/nexus`. Be sure you have run the GEANT4 configuration script. 
 
 To configure the build, use the following commands:
 ```
 cd /path/to/nexus
+mkdir build
 cmake -DGSL_ROOT_DIR=/path/to/gsl -DHDF5_ROOT=/path/to/hdf5 -DCMAKE_INSTALL_PREFIX=/path/to/nexus -S . -B /path/to/nexus/build
 cmake --build /path/to/nexus/build --target install
 ```
