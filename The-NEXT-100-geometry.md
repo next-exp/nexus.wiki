@@ -52,6 +52,8 @@ The following simplifications have been done:
 
   We implement this displacement in the simulation, moving all these volumes rigidly away from the center of their mother volume (the gas of the vessel). However, due to the simplifications of the geometry (i.e., the ICS is a hollow cylinder, rather than made of bars with slightly different thicknesses), the distances between each stave and the ICS do not reproduce exactly those measured in the lab (the red numbers in the picture). We think that the approximation is the best we can do, given the limitation of the simulation. 
 
+We simulate only one hdpe cylinder, while the second semicylinder is not simulated, for simplicity, since both the density and the thickness are small and should not affect much the path of background gammas.  
+
 Warning: the anode and gate rings and the EL gap are not displaced! 
 
 * From the pictures taken during the installation, it seems that the hdpe cylinder is more tightly close to the staves than what appears in the technical drawings. Therefore, we reduce the radius of the hdpe, while keeping its real thickness; this reduction is the largest possible not to have volume overlaps. This way, we are able to displace the FC volumes of a distance as close as possible to that measured in the lab, without volume overlaps.
