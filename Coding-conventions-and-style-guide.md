@@ -9,10 +9,10 @@ The following rules will guide you through the various pitfalls of **header** an
 1. Use forward declarations where possible.
 2. In `#ifndef`-`#define` guards, use the name of the class in capital letters + `_H` at the end.
 3. Use trailing underscores for data members.
-4.a Use lower case letters and underscores for variable names (e.g., `drift_length` rather than `DriftLength`).
-4.b Use capital letters and no underscores for function names (e.g., `DefineMaterials()`).
-5. Add a brief description of the purpose of the class (also in `.cc` files). Use an existing class as an example of the format.
-6. Try not to copy and paste the `#include` from another class, because you'll end up with a lot of them that you'll not use. Keep them to the minimum set needed by your code.
+4. Use lower case letters and underscores for variable names (e.g., `drift_length` rather than `DriftLength`).
+5. Use capital letters and no underscores for function names (e.g., `DefineMaterials()`).
+6. Add a brief description of the purpose of the class (also in `.cc` files). Use an existing class as an example of the format.
+7. Try not to copy and paste the `#include` from another class, because you'll end up with a lot of them that you'll not use. Keep them to the minimum set needed by your code.
 
 In **macro** files, group the commands of the same class and use the same order as in one of the existing files.
 
