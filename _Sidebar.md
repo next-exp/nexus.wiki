@@ -15,7 +15,7 @@
   * [Geometries][geom]
   * [Optical properties][op-prop]
   * [Output format][hdf5]
-  * [Physics processes] [proc]
+  * [Physics processes][proc]
   * [Sensitive detectors][sd]
   * [Tags][tags]
   * [The NEXT-100 geometry][next-100]
