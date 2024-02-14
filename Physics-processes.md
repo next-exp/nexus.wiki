@@ -1,4 +1,4 @@
-# Ionization drift
+### Ionization drift
 
 Ionization electrons are drifted through the active volume using the electron lifetime passed via a configuration parameter as a property of the gas. The value of this parameter can be the one measured in the real detector.
 
