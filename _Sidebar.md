@@ -15,6 +15,7 @@
   * [Geometries][geom]
   * [Optical properties][op-prop]
   * [Output format][hdf5]
+  * [Physics processes] [proc]
   * [Sensitive detectors][sd]
   * [Tags][tags]
   * [The NEXT-100 geometry][next-100]
@@ -36,3 +37,4 @@
 [tags]: https://github.com/next-exp/nexus/wiki/Tags
 [generators]: https://github.com/next-exp/nexus/wiki/Generators
 [geom]: https://github.com/next-exp/nexus/wiki/Geometries
+[proc]: https://github.com/next-exp/nexus/wiki/Physics-processes
