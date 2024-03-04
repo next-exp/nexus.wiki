@@ -17,9 +17,11 @@
   * [Output format][hdf5]
   * [Physics processes][proc]
   * [Sensitive detectors][sd]
-  * [Tags][tags]
   * [The NEXT-100 geometry][next-100]
-  * [User guide][guide]
+* Releases
+  * [List of tags][tags]
+* User guide
+  * [General][guide]
 
 [home]: https://github.com/next-exp/nexus/wiki
 [fastfull]: https://github.com/next-exp/nexus/wiki/Fast-and-full-simulation
