@@ -1,3 +1,23 @@
+tag `v7_07_00` - 4 Mar 2024
+
+	- Add simulation of stainless steel hexagonal grids instead of dielectrics (default now)
+	- Assign lifetime property to the electric field
+	- Rewrite point samplers to follow G4 constructor style and make them more uniform
+	- Add reflection on metals
+	- Add new Th source to be used in NEXT-100
+
+tag `v7_06_00` - 30 Jan 2024
+
+	- Major changes in the NEXT-100 geometry according to current drawings and actual installation
+	- Optimization of the code for cosmogenic simulations: output file size reduction, increased efficiency in primary particle production
+	- Fix bug in some optical properties
+	- Add generic wavelength shifting fiber geometry
+	- Avoid generating permanent output files in tests
+	- Update scintillation time constants and yield for gaseous argon
+	- Update code following style conventions
+	- Add Qt to docker image used in github action
+	- Add automatic overlap tests for main geometries
+
 tag `v7_05_00` - 26 Apr 2023
 
         - Add features to the actions that saves all steps
