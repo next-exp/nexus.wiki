@@ -16,7 +16,7 @@ The way to set the energy limits is by adding in the `.config` file:
 /Actions/DefaultEventAction/min_energy 2.3 MeV
 /Actions/DefaultEventAction/max_energy 3.0 MeV
 
-Notice that, when simulating events that don't deposit any energy (when simulating scintillation light for instance), this option won't store any event. In these cases, one should use the default event action provided by Geant4. This is achieved simply by not specifying any event action in the `.init` file.
+Notice that, when simulating events that don't deposit any energy (when simulating scintillation photons as primary particles for instance), this option won't store any event. In these cases, one should use the default event action provided by Geant4. This is achieved simply by not specifying any event action in the `.init` file.
 
 [_MuonsEventAction_] -> Based on the Default action, and modified to generate control histograms related with muons generation.
 
