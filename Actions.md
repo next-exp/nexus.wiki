@@ -49,3 +49,13 @@ The way to set the list of particles and volumes is by adding in the `.config` f
 ## Interplay among different actions
 
 If you are using `DefaultEventAction`, because you want to save only events that deposit energy a given range, you need to use also `DefaultTrackingAction`, because the calculation of the energy deposition in the former is done using information which is stored in the latter.
+
+## Debugging
+
+Optical photons' trajectories are not stored in the simulation when using `DefaultTrackingAction`, to avoid creating huge output files. If one wants to save them, `OpticalTrackingAction` should be used instead, only for small productions and debugging.
+
+On the other hand, `DefaultEventAction` tries to access the trajectory container, to look for the hits associated with every particle and make a cut on the total deposited energy.
+
+As a consequence, the combination of `DefaultTrackingAction` and `DefaultEventAction` produces a segmentation fault in simulations of optical photons as primary particles, since no other particles are present in the simulation.
+
+For the same reason, using `DefaultEventAction` but not `DefaultTrackingAction` in standard simulations also causes a segmentation fault.
