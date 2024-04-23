@@ -47,6 +47,6 @@ However, in case of a surface between two dielectrics, the result is not as the 
 
 **Other considerations:**
 
-*  The optical material properties table set to a given material is shared by all the geometry. SO take care if you plan to use same material with different optical properties in different places of your geometry.
+*  The optical material properties table set to a given material is shared by all the geometry. So be careful if you plan to use same material with different optical properties in different places of your geometry.
 
-* It is very important in Generic Sensors to set the refractive index of their windows to the one of the neighbor material. In any other case the overall sensor PDE wouldn't math the one set. 
+* It is very important in Generic Sensors to set the refractive index of their windows to the one of the neighbor material. In any other case the overall sensor PDE wouldn't match the one set. 
