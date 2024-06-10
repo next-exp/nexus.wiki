@@ -9,7 +9,7 @@ In all kinds of files there is a group named 'MC' and five tables:
 
 /MC/particles
 
-/MC/sns_position
+/MC/sns_positions
 
 /MC/sns_response
 ```
