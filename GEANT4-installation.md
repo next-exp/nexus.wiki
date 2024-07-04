@@ -12,7 +12,7 @@ where `/path/to/geant4/install` is the path to the installation directory and `/
 
 If you want to use Qt, you need to add the `-DGEANT4_USE_QT=ON` and the  `-DCMAKE_PREFIX_PATH=/path/to/Qt/installation` flags.
 
-In some systems, it is possible that an external installation of Expat is missing and an error is issued during the configuration. In that case, simply turn off the use of external Expat library with the `-DGEANT4_USE_SYSTEM_EXPAT=OFF` option, and GEANT4 will be built with its internal one:
+In some systems, it is possible that an external installation of Expat is missing and an error is issued during the configuration. In that case, simply turn off the use of external Expat library with the `-DGEANT4_USE_SYSTEM_EXPAT=OFF` option, and GEANT4 will be built with its internal one.
 
 To run the build, simply execute make in the build directory:
 
