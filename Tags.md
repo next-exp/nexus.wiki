@@ -1,4 +1,4 @@
-tag `v7_08_02` - 26 June 2025
+tag `v7_09_00` - 26 June 2025
 
 	- PR 261: Configurable drift velocities
 	- PR 262: EL gain equation has been updated to be more consistent with literature
