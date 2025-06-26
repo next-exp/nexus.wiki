@@ -1,3 +1,29 @@
+tag `v7_08_02` - 26 June 2025
+
+	- PR 261: Configurable drift velocities
+	- PR 262: EL gain equation has been updated to be more consistent with literature
+	- PR 263: Fix to the configurable drift velocities
+	- PR 264: Updates to the WLS Fibres
+	- PR 265: Fixes issues related to large start ids
+	- PR 266: Add NEXT-100 generator for events from the cathode surface
+
+
+tag `v7_08_01` - 27 Sept 2024
+
+	- PR 252: Fix compilation issue
+	- PR 253: Fix to the PSF Sampler
+	- PR 254: Use dielectric grid for overlap checks
+	- PR 255: Add warnings for deprecated classes
+	- PR 256: Improve User warning errors
+
+tag `v7_08_00` - 9 Apr 2024
+
+	- This release adds the calculation of Xe density according to the isotopic composition.
+
+tag `v7_07_01` - 8 Mar 2024
+
+	- This tag changes the metal reflectivities to mostly specular.
+
 tag `v7_07_00` - 4 Mar 2024
 
 	- Add simulation of stainless steel hexagonal grids instead of dielectrics (default now)
