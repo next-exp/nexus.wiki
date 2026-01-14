@@ -1,3 +1,15 @@
+tag `v7_10_01` - 14 January 2026
+
+	- PR 272: Fix distance between dice boards.
+
+    Light tables were generated with this tag
+
+tag `v7_10_00` - 27 November 2025
+
+	- PR 267: Update SiPM mask hole dimensions
+	- PR 269: Reduce PTFE reflectivity by 4 percent
+	- PR 269: Update NEXT100 TPB thickness
+
 tag `v7_09_00` - 26 June 2025
 
 	- PR 261: Configurable drift velocities
