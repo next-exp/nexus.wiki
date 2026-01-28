@@ -36,7 +36,7 @@ Here you can find two examples of configuration files for both cases:
 ```
 Notes:
 
-*G4OpticalPhysics must be switched on to generate S1 photons when energy is deposited.
+*G4OpticalPhysics must be switched on when simulating optical photons modelling scintillation light -- important for S1/S2.
 
 **DefaultSteppingAction and DefaultStackingAction should be included. These actions ensure that simulated events are only done for events in the energy range specified in the min/max energy range in the config file. (This feature is available from nexus tag v07_11_00)
 
