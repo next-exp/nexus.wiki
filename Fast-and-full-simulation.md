@@ -100,7 +100,9 @@ Example is generating Kr 83 events in the NEXT active volume
 ### init file
 ```
 # Physics Lists
-# Make sure no G4OpticalPhysics is here
+
+# ** Make sure no G4OpticalPhysics is here **
+
 /PhysicsList/RegisterPhysics G4EmStandardPhysics_option4
 /PhysicsList/RegisterPhysics G4DecayPhysics
 /PhysicsList/RegisterPhysics G4RadioactiveDecayPhysics 
@@ -136,7 +138,7 @@ Example is generating Kr 83 events in the NEXT active volume
 /Geometry/Next100/elfield       false                      # Important *
 /Geometry/Next100/gas           depletedXe
 
-/Geometry/PmtR11410/time_binning 25. nanosecond
+/Geometry/PmtR11410/time_binning     25. nanosecond
 /Geometry/Next100/sipm_time_binning  1. microsecond
 
 # persistency
@@ -152,7 +154,7 @@ Example is generating Kr 83 events in the NEXT active volume
 ```
 Notes:
 
-*Switching off full simulation requires (1) `efield` to be set to false. This drifts the created ionization electrons. (2) `clustering`, `drift`, and `electroluminescence` to be set to false. Usually setting the `efield` to false prevents the others from being activated, but can't hurt to switch all params off.  
+*Switching off full simulation requires (1) `efield` to be set to false. This drifts the created ionization electrons. (2) `clustering`, `drift`, and `electroluminescence` to be set to false. 
 
 
 For more information on the parameters of the configuration files you can refer to the slides of [the nexus course](https://next.ific.uv.es/DocDB/0013/001329/002/NexusCourseDay2.pdf).
