@@ -60,6 +60,7 @@ Notes:
 /Geometry/PmtR11410/time_binning     25. nanosecond
 /Geometry/Next100/sipm_time_binning  1. microsecond
 
+# The parameters below are used in the full sim, you can adjust them as needed
 /Geometry/Next100/drift_v            0.87 mm/microsecond
 /Geometry/Next100/EL_drift_v         5.16 mm/microsecond
 
@@ -142,8 +143,8 @@ Example is generating Kr 83 events in the NEXT active volume
 /Geometry/Next100/sipm_time_binning  1. microsecond
 
 # persistency
-/nexus/random_seed             100
-/nexus/persistency/start_id    100
+/nexus/random_seed             1
+/nexus/persistency/start_id    0
 /nexus/persistency/output_file NEXT100_Kr83m
 
 ### PHYSICS
