@@ -31,6 +31,8 @@ To store particles in the output file is necessary to use one of the following t
 
 **/nexus/RegisterSteppingAction**
 
+[_DefaultSteppingAction_] -> It is used in full simulation only to simulate events that deposit energy within a specific energy range. Available from nexus v07_11_00.
+
 [_AnalysisSteppingAction_] -> It prints the total number of photons detected by all kinds of photosensors at the end of the run.
 
 [_SaveAllSteppingAction_] -> It stores all the steps information of the specified particles in the specified volumes. It yields huge output files.
@@ -43,7 +45,7 @@ The way to set the list of particles and volumes is by adding in the `.config` f
 
 **/nexus/RegisterStackingAction**
 
-[_DefaultStackingAction_] -> Not used at the moment.
+[_DefaultStackingAction_] -> It is used in conjunction with _DefaultSteppingAction_ in full simulation only to simulate events that deposit energy within a specific energy range. Available from nexus v07_11_00.
 
 
 ## Interplay among different actions
